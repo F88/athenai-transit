@@ -1,13 +1,13 @@
 {
   "sourceName": "keio-bus",
-  "checkedAt": "2026-11-30T10:07:52.400Z",
+  "checkedAt": "2026-12-01T10:08:59.793Z",
   "resourceUrls": [
     "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261001",
     "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261201"
   ],
   "result": "attention",
   "warnings": [
-    "REMOTE_KNOWN_BEFORE_PERIOD"
+    "REMOTE_KNOWN_IN_PERIOD"
   ],
   "errors": []
 }
