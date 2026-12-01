@@ -1,77 +1,9 @@
 {
   "sourceName": "iyotetsu-bus",
   "type": "gtfs",
-  "status": "ok",
-  "downloadedAt": "2026-11-30T00:25:57.316Z",
+  "status": "error",
+  "downloadedAt": "2026-12-01T00:33:27.191Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=20261025",
-  "size": 877529,
-  "contentType": "application/octet-stream",
-  "durationMs": 2981,
-  "archivePath": "workspace/_archives/gtfs/iyotetsu-bus/AllLines_20261130-002600.zip",
-  "extractedFiles": [
-    {
-      "name": "agency.txt",
-      "size": 192
-    },
-    {
-      "name": "stops.txt",
-      "size": 75030
-    },
-    {
-      "name": "routes.txt",
-      "size": 6067
-    },
-    {
-      "name": "trips.txt",
-      "size": 253598
-    },
-    {
-      "name": "pattern_jp.txt",
-      "size": 7774
-    },
-    {
-      "name": "stop_times.txt",
-      "size": 5954733
-    },
-    {
-      "name": "fare_attributes.txt",
-      "size": 3744
-    },
-    {
-      "name": "fare_rules.txt",
-      "size": 883307
-    },
-    {
-      "name": "calendar.txt",
-      "size": 719
-    },
-    {
-      "name": "calendar_dates.txt",
-      "size": 452
-    },
-    {
-      "name": "feed_info.txt",
-      "size": 189
-    },
-    {
-      "name": "translations.txt",
-      "size": 142461
-    },
-    {
-      "name": "office_jp.txt",
-      "size": 191
-    },
-    {
-      "name": "shapes.txt",
-      "size": 76
-    }
-  ],
-  "feedInfo": {
-    "publisherName": "伊予鉄バス株式会社",
-    "publisherUrl": "https://www.iyotetsu.co.jp/",
-    "lang": "ja",
-    "startDate": "20261025",
-    "endDate": "20261130",
-    "version": "20261025_20261130"
-  }
+  "durationMs": 3891,
+  "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=20261025&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }

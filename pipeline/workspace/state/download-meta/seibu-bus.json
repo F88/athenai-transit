@@ -2,12 +2,12 @@
   "sourceName": "seibu-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-11-30T00:26:08.690Z",
+  "downloadedAt": "2026-12-01T00:33:39.296Z",
   "url": "https://api.odpt.org/api/v4/files/SeibuBus/data/SeibuBus-GTFS.zip",
-  "size": 4265703,
+  "size": 4237992,
   "contentType": "application/zip",
-  "durationMs": 3795,
-  "archivePath": "workspace/_archives/gtfs/seibu-bus/SeibuBus-GTFS_20261130-002612.zip",
+  "durationMs": 2877,
+  "archivePath": "workspace/_archives/gtfs/seibu-bus/SeibuBus-GTFS_20261201-003341.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -23,23 +23,23 @@
     },
     {
       "name": "stops.txt",
-      "size": 264239
+      "size": 262893
     },
     {
       "name": "translations.txt",
-      "size": 711001
+      "size": 707647
     },
     {
       "name": "routes.txt",
-      "size": 21627
+      "size": 21566
     },
     {
       "name": "trips.txt",
-      "size": 2863045
+      "size": 2857186
     },
     {
       "name": "stop_times.txt",
-      "size": 41037853
+      "size": 40947354
     },
     {
       "name": "calendar.txt",
@@ -47,15 +47,15 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 2383
+      "size": 4735
     },
     {
       "name": "fare_attributes.txt",
-      "size": 34169
+      "size": 33249
     },
     {
       "name": "fare_rules.txt",
-      "size": 6333329
+      "size": 6114004
     },
     {
       "name": "feed_info.txt",
@@ -66,8 +66,8 @@
     "publisherName": "西武バス",
     "publisherUrl": "https://www.seibubus.co.jp",
     "lang": "ja",
-    "startDate": "20261101",
-    "endDate": "20261231",
-    "version": "20261019"
+    "startDate": "20261201",
+    "endDate": "20270331",
+    "version": "20261117"
   }
 }
