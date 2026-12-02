@@ -2,12 +2,12 @@
   "sourceName": "nishi-tokyo-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-01T00:33:35.903Z",
+  "downloadedAt": "2026-12-02T00:29:30.603Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=20261001",
   "size": 2634754,
   "contentType": "application/octet-stream",
-  "durationMs": 2189,
-  "archivePath": "workspace/_archives/gtfs/nishi-tokyo-bus/NTBus_20261201-003337.zip",
+  "durationMs": 3066,
+  "archivePath": "workspace/_archives/gtfs/nishi-tokyo-bus/NTBus_20261202-002933.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
