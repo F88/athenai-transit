@@ -2,8 +2,8 @@
   "sourceName": "hankyu-ferry",
   "type": "gtfs",
   "status": "error",
-  "downloadedAt": "2026-12-02T00:29:11.336Z",
+  "downloadedAt": "2026-12-03T00:31:46.388Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/HankyuFerry/schedul_hankyu.zip?date=20260929",
-  "durationMs": 4132,
+  "durationMs": 3848,
   "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/HankyuFerry/schedul_hankyu.zip?date=20260929&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }
