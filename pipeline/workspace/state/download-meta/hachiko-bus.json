@@ -2,12 +2,12 @@
   "sourceName": "hachiko-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-03T00:31:54.775Z",
+  "downloadedAt": "2026-12-04T00:32:46.775Z",
   "url": "https://www.arcgis.com/sharing/rest/content/items/185d0dbc980443b8b60e135349e2ae5e/data",
   "size": 73419,
   "contentType": "application/zip",
-  "durationMs": 363,
-  "archivePath": "workspace/_archives/gtfs/hachiko-bus/data_20261203-003155",
+  "durationMs": 239,
+  "archivePath": "workspace/_archives/gtfs/hachiko-bus/data_20261204-003247",
   "extractedFiles": [
     {
       "name": "agency.txt",

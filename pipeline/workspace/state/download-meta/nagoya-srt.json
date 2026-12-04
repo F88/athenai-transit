@@ -1,73 +1,9 @@
 {
   "sourceName": "nagoya-srt",
   "type": "gtfs",
-  "status": "ok",
-  "downloadedAt": "2026-12-03T00:32:01.938Z",
+  "status": "error",
+  "downloadedAt": "2026-12-04T00:32:52.483Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=20260911",
-  "size": 7320,
-  "contentType": "application/octet-stream",
-  "durationMs": 1378,
-  "archivePath": "workspace/_archives/gtfs/nagoya-srt/NagoyaSRT_AllLines_20261203-003203.zip",
-  "extractedFiles": [
-    {
-      "name": "fare_attributes.txt",
-      "size": 71
-    },
-    {
-      "name": "fare_rules.txt",
-      "size": 61
-    },
-    {
-      "name": "feed_info.txt",
-      "size": 236
-    },
-    {
-      "name": "routes.txt",
-      "size": 221
-    },
-    {
-      "name": "stop_times.txt",
-      "size": 12471
-    },
-    {
-      "name": "stops.txt",
-      "size": 672
-    },
-    {
-      "name": "transfers.txt",
-      "size": 57
-    },
-    {
-      "name": "translations.txt",
-      "size": 5642
-    },
-    {
-      "name": "trips.txt",
-      "size": 1855
-    },
-    {
-      "name": "agency.txt",
-      "size": 300
-    },
-    {
-      "name": "calendar.txt",
-      "size": 141
-    },
-    {
-      "name": "calendar_dates.txt",
-      "size": 187
-    },
-    {
-      "name": "shapes.txt",
-      "size": 5124
-    }
-  ],
-  "feedInfo": {
-    "publisherName": "名古屋市",
-    "publisherUrl": "https://www.city.nagoya.jp/shisei/keikaku/1009818/1010119/1010123.html",
-    "lang": "ja",
-    "startDate": "20260911",
-    "endDate": "20270331",
-    "version": "2026/09/11改正-見える化ver2.6e"
-  }
+  "durationMs": 3863,
+  "error": "Failed after 3 attempts (https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=20260911): Error: HTTP 404 Not Found"
 }
