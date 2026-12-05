@@ -19,27 +19,23 @@ below. If this file conflicts with a newer run, the run wins.
 
 ## Snapshot
 
-- Checked at: 2026-12-05 14:15 +09:00 (run executed 2026-12-05 14:07 +09:00)
-- Source run: <https://github.com/F88/athenai-transit/actions/runs/47482224014>
-- Update job: 2026-12-05 13:54 +09:00 workflow_dispatch run of
-  upload-transit-data-to-vercel-blob.yml after PR #373 was merged,
-  concluded success WITH partial failure: GTFS download 44 of 46
-  succeeded, 2 failed with HTTP 404 on the adopted date= URL (iyotetsu-bus,
-  nagoya-srt). Blob upload: Done: 137 uploaded, 0 failed
-  (<https://github.com/F88/athenai-transit/actions/runs/47481110772>)
+- Checked at: 2026-12-05 14:40 +09:00 (run executed 2026-12-05 14:34 +09:00)
+- Source run: <https://github.com/F88/athenai-transit/actions/runs/47484532311>
+- Update job: 2026-12-05 14:28 +09:00 workflow_dispatch run of
+  upload-transit-data-to-vercel-blob.yml after PR #375 was merged,
+  concluded success with no partial failure (every `Warn on *` / `Fail on *`
+  step skipped)
+  (<https://github.com/F88/athenai-transit/actions/runs/47484005798>)
 
 ## Triage
 
 <!-- Overwritten on every check run. Absolute dates only. -->
 
-Total: 41 sources checked, 0 errors, 2 warnings, 19 info (exit 2 attention).
+Total: 41 sources checked, 0 errors, 0 warnings, 19 info (exit 0).
 
 ### CRITICAL
 
-| Source       | Adopted (start_at)                                          | Remote                                                                                               |
-| ------------ | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| iyotetsu-bus | date=20261025 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31, `in`) -> adopted date=20261201 (2026-12-05) |
-| nagoya-srt   | date=20260911 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261203 (2026-12-03, feed 2026-12-02 - 2027-03-31, `in`) -> adopted date=20261203 (2026-12-05) |
+(none)
 
 ### UPDATE CANDIDATE
 
@@ -54,26 +50,28 @@ Total: 41 sources checked, 0 errors, 2 warnings, 19 info (exit 2 attention).
 
 ### No action
 
-Adopted is the newest valid revision for (28): kyoto-bus, rinko-bus,
+Adopted is the newest valid revision for (30): kyoto-bus, rinko-bus,
 yokohama-municipal-subway, yokohama-municipal-bus, kita-bus, bunkyo-c-bus,
 chiyoda-bus, oshima-bus, kanto-bus, itsukishima-kisen, miyake-bus,
 chuo-bus, keio-bus, okushiri-ferry, sanwa-shosen, odakyu-bus,
-uwajima-unyu, shinagawa-c-bus, ota-c-bus, meguro-c-bus, kyoto-city-bus,
-tokai-kisen, nishi-tokyo-bus, keisei-transit-bus, orange-ferry,
-taito-c-bus, suginami-gsm, kawasaki-city-bus.
+uwajima-unyu, iyotetsu-bus, nagoya-srt, shinagawa-c-bus, ota-c-bus,
+meguro-c-bus, kyoto-city-bus, tokai-kisen, nishi-tokyo-bus,
+keisei-transit-bus, orange-ferry, taito-c-bus, suginami-gsm,
+kawasaki-city-bus.
 
 Watch: adopted feed ends 2026-12-31 and no remote resource newer than LOCAL
 exists (as of 2026-12-05) for yokohama-municipal-subway, kita-bus,
-miyake-bus, okushiri-ferry, sanwa-shosen, uwajima-unyu, tokai-kisen,
-nishi-tokyo-bus. Re-check before 2027-01-01. odakyu-bus reports no feed end
-(`in-no-end`); its feed version string is 20261001_20261130.
+miyake-bus, okushiri-ferry, sanwa-shosen, uwajima-unyu, iyotetsu-bus,
+tokai-kisen, nishi-tokyo-bus. Re-check before 2027-01-01. odakyu-bus
+reports no feed end (`in-no-end`); its feed version string is
+20261001_20261130.
 
 ### OUT OF SCOPE
 
 9 sources with no remote table in Members Portal API
 (kagoshima-maritime-bureau, mir-train, seibu-bus, tama-monorail, toei-bus,
 toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); all 9 downloaded
-OK in the 2026-12-05 13:54 update job. tokyo-cruise-ship local feed ends
+OK in the 2026-12-05 14:28 update job. tokyo-cruise-ship local feed ends
 2026-12-31. The 5 sources not in the checker's target list (actv-nav,
 chii-bus, hachiko-bus, itabashi-rin2-bus, vag-freiburg) downloaded OK in
 the same update job.
@@ -179,3 +177,7 @@ the same update job.
 - DECIDED 2026-12-05 (user approved both): bump iyotetsu-bus date=20261201
   (f75b9479-0b92-4652-a25a-d91c8925fb7e) and nagoya-srt date=20261203
   (cd8f72da-cbcd-4a87-a394-decc28ef5c26). This resolves the PENDING entry.
+- APPLIED (PR #375, merged 2026-12-05 14:27 +09:00): iyotetsu-bus
+  date=20261201, nagoya-srt date=20261203. The 2026-12-05 14:34 check run
+  confirms both as adopted (LOCAL on row #1, `in`); the 14:28 update job
+  had no partial failure (all 46 GTFS sources downloaded).
