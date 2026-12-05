@@ -2,12 +2,12 @@
   "sourceName": "meimon-taiyo-ferry",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T00:22:36.756Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/MeimonTaiyoFerry/AllLines.zip?date=20261101",
-  "size": 4094,
+  "downloadedAt": "2026-12-05T04:56:35.039Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/MeimonTaiyoFerry/AllLines.zip?date=20261201",
+  "size": 4093,
   "contentType": "application/octet-stream",
-  "durationMs": 1273,
-  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20261205-002238.zip",
+  "durationMs": 1434,
+  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20261205-045636.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -74,8 +74,8 @@
     "publisherName": "名門大洋フェリー",
     "publisherUrl": "https://www.cityline.co.jp/",
     "lang": "ja",
-    "startDate": "20261101",
-    "endDate": "20261130",
+    "startDate": "20261201",
+    "endDate": "20261231",
     "version": "2.0"
   }
 }

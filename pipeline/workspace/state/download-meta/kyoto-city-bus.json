@@ -1,9 +1,69 @@
 {
   "sourceName": "kyoto-city-bus",
   "type": "gtfs",
-  "status": "error",
-  "downloadedAt": "2026-12-05T00:22:48.681Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261104",
-  "durationMs": 3980,
-  "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261104&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
+  "status": "ok",
+  "downloadedAt": "2026-12-05T04:56:48.439Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261110",
+  "size": 5689519,
+  "contentType": "application/octet-stream",
+  "durationMs": 3920,
+  "archivePath": "workspace/_archives/gtfs/kyoto-city-bus/Kyoto_City_Bus_GTFS_20261205-045652.zip",
+  "extractedFiles": [
+    {
+      "name": "agency.txt",
+      "size": 193
+    },
+    {
+      "name": "calendar.txt",
+      "size": 958
+    },
+    {
+      "name": "calendar_dates.txt",
+      "size": 13457
+    },
+    {
+      "name": "fare_attributes.txt",
+      "size": 694
+    },
+    {
+      "name": "fare_rules.txt",
+      "size": 733863
+    },
+    {
+      "name": "feed_info.txt",
+      "size": 205
+    },
+    {
+      "name": "routes.txt",
+      "size": 13815
+    },
+    {
+      "name": "shapes.txt",
+      "size": 3965904
+    },
+    {
+      "name": "stop_times.txt",
+      "size": 56002229
+    },
+    {
+      "name": "stops.txt",
+      "size": 261017
+    },
+    {
+      "name": "translations.txt",
+      "size": 760870
+    },
+    {
+      "name": "trips.txt",
+      "size": 1957820
+    }
+  ],
+  "feedInfo": {
+    "publisherName": "京都市交通局",
+    "publisherUrl": "https://www.city.kyoto.lg.jp/kotsu/",
+    "lang": "ja",
+    "startDate": "20261027",
+    "endDate": "20270331",
+    "version": "Kyoto_City_Bus_GTFS_2026_0012_04"
+  }
 }

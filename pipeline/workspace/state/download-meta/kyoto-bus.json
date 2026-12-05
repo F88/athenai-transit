@@ -2,12 +2,12 @@
   "sourceName": "kyoto-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T00:22:47.969Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261107",
-  "size": 920004,
+  "downloadedAt": "2026-12-05T04:56:47.574Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261205",
+  "size": 908849,
   "contentType": "application/octet-stream",
-  "durationMs": 2340,
-  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261205-002250.zip",
+  "durationMs": 2764,
+  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261205-045650.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 5492
+      "size": 5240
     },
     {
       "name": "fare_attributes.txt",
@@ -27,7 +27,7 @@
     },
     {
       "name": "fare_rules.txt",
-      "size": 810456
+      "size": 808737
     },
     {
       "name": "feed_info.txt",
@@ -39,11 +39,11 @@
     },
     {
       "name": "pattern_jp.txt",
-      "size": 17660
+      "size": 17527
     },
     {
       "name": "routes.txt",
-      "size": 9576
+      "size": 9351
     },
     {
       "name": "shapes.txt",
@@ -51,27 +51,27 @@
     },
     {
       "name": "stops.txt",
-      "size": 59723
+      "size": 41070
     },
     {
       "name": "stop_times.txt",
-      "size": 10538436
+      "size": 10424718
     },
     {
       "name": "translations.txt",
-      "size": 492955
+      "size": 488974
     },
     {
       "name": "trips.txt",
-      "size": 610129
+      "size": 584625
     }
   ],
   "feedInfo": {
     "publisherName": "京都バス",
     "publisherUrl": "https://www.kyotobus.jp/",
     "lang": "ja",
-    "startDate": "20261107",
+    "startDate": "20261205",
     "endDate": "20270404",
-    "version": "20261107_20270404"
+    "version": "20261205_20270404"
   }
 }

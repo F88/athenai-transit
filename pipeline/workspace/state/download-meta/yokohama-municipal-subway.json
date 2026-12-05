@@ -2,12 +2,12 @@
   "sourceName": "yokohama-municipal-subway",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T00:22:33.675Z",
+  "downloadedAt": "2026-12-05T04:56:32.224Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20251226",
   "size": 263477,
   "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1866,
-  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-subway/Train_20261205-002235.zip",
+  "durationMs": 2074,
+  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-subway/Train_20261205-045634.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

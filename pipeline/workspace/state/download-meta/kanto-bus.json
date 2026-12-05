@@ -2,12 +2,12 @@
   "sourceName": "kanto-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T00:22:44.333Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=20261014",
-  "size": 2484580,
+  "downloadedAt": "2026-12-05T04:56:42.351Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=20261201",
+  "size": 2367128,
   "contentType": "application/octet-stream",
-  "durationMs": 2539,
-  "archivePath": "workspace/_archives/gtfs/kanto-bus/AllLines_20261205-002246.zip",
+  "durationMs": 3182,
+  "archivePath": "workspace/_archives/gtfs/kanto-bus/AllLines_20261205-045645.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -15,23 +15,23 @@
     },
     {
       "name": "stops.txt",
-      "size": 122311
+      "size": 122500
     },
     {
       "name": "routes.txt",
-      "size": 28127
+      "size": 28235
     },
     {
       "name": "trips.txt",
-      "size": 1665809
+      "size": 1663321
     },
     {
       "name": "pattern_jp.txt",
-      "size": 26357
+      "size": 26511
     },
     {
       "name": "stop_times.txt",
-      "size": 22589780
+      "size": 22565239
     },
     {
       "name": "fare_attributes.txt",
@@ -39,7 +39,7 @@
     },
     {
       "name": "fare_rules.txt",
-      "size": 884965
+      "size": 882859
     },
     {
       "name": "calendar.txt",
@@ -55,7 +55,7 @@
     },
     {
       "name": "translations.txt",
-      "size": 264917
+      "size": 265247
     },
     {
       "name": "office_jp.txt",
@@ -66,8 +66,8 @@
     "publisherName": "NECネクサソリューションズ株式会社",
     "publisherUrl": "https://www.nec-nexs.com",
     "lang": "ja",
-    "startDate": "20261001",
-    "endDate": "20261014",
-    "version": "20261001_20261014"
+    "startDate": "20261201",
+    "endDate": "20270530",
+    "version": "20261201_00000000"
   }
 }
