@@ -1,13 +1,13 @@
 {
   "sourceName": "hankyu-ferry",
-  "checkedAt": "2026-12-04T10:06:51.567Z",
+  "checkedAt": "2026-12-05T05:09:30.193Z",
   "resourceUrls": [
     "https://api.odpt.org/api/v4/files/odpt/HankyuFerry/schedul_hankyu.zip?date=20261120",
     "https://api.odpt.org/api/v4/files/odpt/HankyuFerry/schedul_hankyu.zip?date=20270201"
   ],
   "result": "attention",
   "warnings": [
-    "LOCAL_NO_DOWNLOAD_REPORT"
+    "REMOTE_KNOWN_BEFORE_PERIOD"
   ],
   "errors": []
 }
