@@ -21,6 +21,12 @@ and this project adheres to [CalVer](https://calver.org/).
 - Data: kyoto-bus の GTFS resource を 20261107 版へ更新。
 - Data: yokohama-municipal-bus の GTFS resource を 20261101 版へ更新。
 - Data: kawasaki-city-bus の GTFS resource を 20261101 版へ更新。
+- Data: kanto-bus の GTFS resource を 20261201 版へ更新。
+- Data: meimon-taiyo-ferry の GTFS resource を 20261201 版へ更新。
+- Data: keio-bus の GTFS resource を 20261201 版へ更新。
+- Data: kyoto-city-bus の GTFS resource を 20261110 版へ更新。
+- Data: hankyu-ferry の GTFS resource を 20261120 版へ更新。
+- Data: kyoto-bus の GTFS resource を 20261205 版へ更新。
 
 ## [2026.10.02]
 

@@ -19,51 +19,57 @@ below. If this file conflicts with a newer run, the run wins.
 
 ## Snapshot
 
-- Checked at: 2026-11-07 21:49 +09:00 (run executed 2026-11-07 21:47 +09:00)
-- Source run: <https://github.com/F88/athenai-transit/actions/runs/42374037627>
-- Update job: 2026-11-07 21:39 +09:00 workflow_dispatch run of
-  upload-transit-data-to-vercel-blob.yml on merge commit 5c640340 (PR #372)
-  concluded success with no partial failure: GTFS download 46 of 46
-  succeeded, every build step 0 failed / 0 skipped. Blob upload: Done: 143
-  uploaded, 0 failed
-  (<https://github.com/F88/athenai-transit/actions/runs/42373481675>)
+- Checked at: 2026-12-05 13:25 +09:00 (run executed 2026-12-04 19:05 +09:00)
+- Source run: <https://github.com/F88/athenai-transit/actions/runs/47312610355>
+- Update job: 2026-12-05 09:21 +09:00 scheduled run of
+  upload-transit-data-to-vercel-blob.yml concluded success WITH partial
+  failure: GTFS download 41 of 46 succeeded, 5 failed with HTTP 404 on the
+  adopted date= URL (hankyu-ferry, iyotetsu-bus, keio-bus, kyoto-city-bus,
+  nagoya-srt); those 5 were skipped/failed in every build step. Blob
+  upload: Done: 128 uploaded, 0 failed
+  (<https://github.com/F88/athenai-transit/actions/runs/47453728254>)
 
 ## Triage
 
 <!-- Overwritten on every check run. Absolute dates only. -->
 
-Total: 41 sources checked, 2 errors, 0 warnings, 19 info (exit 1 critical).
+Total: 41 sources checked, 4 errors, 5 warnings, 20 info (exit 1 critical).
 
 ### CRITICAL
 
-| Source    | Adopted (start_at)                                                                        | Remote                                                                           |
-| --------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| kanto-bus | date=20261014 (2026-10-14, feed 2026-10-01 - 2026-10-14, status `after`; ADOPTED_EXPIRED) | 1 resource, 0 currently valid (REMOTE_NO_VALID_DATA); LOCAL is the only resource |
+| Source             | Adopted (start_at)                                                                        | Remote                                                                                                                                                                                                               |
+| ------------------ | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| kanto-bus          | date=20261014 (2026-10-14, feed 2026-10-01 - 2026-10-14, status `after`; ADOPTED_EXPIRED) | date=20261201 (2026-12-01, feed 2026-12-01 - 2027-05-30, `in`) -> adopted date=20261201 (2026-12-05)                                                                                                                 |
+| meimon-taiyo-ferry | date=20261101 (feed 2026-11-01 - 2026-11-30; ADOPTED_MISSING, ADOPTED_EXPIRED)            | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31, `in`); date=20270101 (`before`, feed 2027-01-01 - 2027-01-31); date=20270201 (`before`, feed 2027-02-01 - 2027-02-28) -> adopted date=20261201 (2026-12-05) |
+| keio-bus           | date=20261001 (feed 2026-10-01 - 2026-12-31; ADOPTED_MISSING; download HTTP 404)          | date=20261201 (2026-12-01, feed 2026-12-01 - 2027-12-31, `in`) -> adopted date=20261201 (2026-12-05)                                                                                                                 |
+| iyotetsu-bus       | date=20261025 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT)                               | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31, `in`)                                                                                                                                                       |
+| kyoto-city-bus     | date=20261104 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT)                               | date=20261110 (2026-11-10, feed 2026-10-27 - 2027-03-31, `in`) -> adopted date=20261110 (2026-12-05)                                                                                                                 |
+| nagoya-srt         | date=20260911 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT)                               | date=20261203 (2026-12-03, feed 2026-12-02 - 2027-03-31, `in`)                                                                                                                                                       |
+| hankyu-ferry       | date=20260929 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT)                               | date=20261120 (2026-11-20, feed 2026-11-20 - 2027-01-31, `in`); date=20270201 (`before`, feed 2027-02-01 - 2027-02-28) -> adopted date=20261120 (2026-12-05)                                                         |
 
 ### UPDATE CANDIDATE
 
-(none)
+| Source    | Adopted (start_at)                                       | Newer (start_at)                                                                                                                                                                  |
+| --------- | -------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| kyoto-bus | date=20261107 (2026-11-07, feed 2026-11-07 - 2027-04-04) | newest `in`: date=20261130 (2026-11-30, feed 2026-11-30 - 2027-04-04); also date=20261205 (`before` at check, feed 2026-12-05 - 2027-04-04) -> adopted date=20261205 (2026-12-05) |
 
 ### UPCOMING
 
-| Source             | Adopted (start_at)                                       | Newer (start_at)                                                                                                   | Adopt on/after                                        |
-| ------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
-| kyoto-bus          | date=20261107 (2026-11-07, feed 2026-11-07 - 2027-04-04) | date=20261109 (2026-11-09, feed 2026-11-09 - 2027-04-04)                                                           | 2026-11-09                                            |
-| meimon-taiyo-ferry | date=20261101 (2026-11-01, feed 2026-11-01 - 2026-11-30) | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31); date=20270101 (2027-01-01, feed 2027-01-01 - 2027-01-31) | 2026-12-01 (adopted feed ends 2026-11-30); 2027-01-01 |
+(none)
 
 ### No action
 
-Adopted is the newest valid revision for (29): rinko-bus,
+Adopted is the newest valid revision for (24): rinko-bus,
 yokohama-municipal-subway, yokohama-municipal-bus, kita-bus, bunkyo-c-bus,
-chiyoda-bus, oshima-bus, keio-bus, iyotetsu-bus, itsukishima-kisen,
-miyake-bus, chuo-bus, okushiri-ferry, sanwa-shosen, odakyu-bus,
-hankyu-ferry, uwajima-unyu, shinagawa-c-bus, ota-c-bus, meguro-c-bus,
-nishi-tokyo-bus, tokai-kisen, keisei-transit-bus, suginami-gsm,
-orange-ferry, taito-c-bus, kyoto-city-bus, kawasaki-city-bus, nagoya-srt.
+chiyoda-bus, oshima-bus, itsukishima-kisen, miyake-bus, chuo-bus,
+okushiri-ferry, sanwa-shosen, odakyu-bus, uwajima-unyu, shinagawa-c-bus,
+ota-c-bus, meguro-c-bus, tokai-kisen, nishi-tokyo-bus, keisei-transit-bus,
+orange-ferry, taito-c-bus, suginami-gsm, kawasaki-city-bus.
 
-Watch: the adopted feed of iyotetsu-bus (date=20261025, feed end 2026-11-30)
-ends within 30 days and no remote resource newer than LOCAL exists (as of
-2026-11-07). Re-check before 2026-12-01. odakyu-bus reports no feed end
+Watch: adopted feed ends 2026-12-31 and no remote resource newer than LOCAL
+exists (as of 2026-12-04) for yokohama-municipal-subway, kita-bus,
+miyake-bus, okushiri-ferry, sanwa-shosen, uwajima-unyu, tokai-kisen,
+nishi-tokyo-bus. Re-check before 2027-01-01. odakyu-bus reports no feed end
 (`in-no-end`); its feed version string is 20261001_20261130.
 
 ### OUT OF SCOPE
@@ -71,9 +77,10 @@ ends within 30 days and no remote resource newer than LOCAL exists (as of
 9 sources with no remote table in Members Portal API
 (kagoshima-maritime-bureau, mir-train, seibu-bus, tama-monorail, toei-bus,
 toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); all 9 downloaded
-OK in the 2026-11-07 21:39 update job. tokyo-cruise-ship local feed ends
-2026-12-31. itabashi-rin2-bus (fixed URL, not in the checker's target
-list) downloaded OK in the same update job.
+OK in the 2026-12-05 09:21 update job. tokyo-cruise-ship local feed ends
+2026-12-31. The 5 sources not in the checker's target list (actv-nav,
+chii-bus, hachiko-bus, itabashi-rin2-bus, vag-freiburg) downloaded OK in
+the same update job.
 
 ## Decisions / Pending
 
@@ -143,3 +150,21 @@ list) downloaded OK in the same update job.
       The 2026-11-07 21:47 check run confirms all 10 sources as adopted (LOCAL
       marker present); data built and uploaded to Blob by the update job linked
       above.
+- DECIDED 2026-12-05 (from check run 47312610355; user chose the 7 CRITICAL
+  sources; kyoto-bus added separately below): bump kanto-bus date=20261201
+  (06500a73-a511-4e6a-954f-970253dccf6c), meimon-taiyo-ferry date=20261201
+  (b1c8cb3a-8cde-4d26-a679-45edc1b3a282), keio-bus date=20261201
+  (856320d8-ce8a-4bab-932d-bf4a2d57f5a0), kyoto-city-bus date=20261110
+  (f35aa3ef-3e23-4f90-ae1c-246cac0e1a7e), hankyu-ferry date=20261120
+  (d5267dc3-7381-4574-b7a6-0d1ae3c94bfa); each CKAN resource read from its
+  dataset page on 2026-12-05. This resolves the kanto-bus expired-feed note
+  above once merged.
+- PENDING (2026-12-05): iyotetsu-bus date=20261201 and nagoya-srt
+  date=20261203 are listed in the Members Portal API but their CKAN dataset
+  pages show no matching resource (iyotetsu-bus page shows only 20261001;
+  nagoya-srt only 20260911), so no resourceId could be paired. Both still
+  fail download with HTTP 404 on the adopted date=.
+- DECIDED 2026-12-05 (added after the deferral above was reconsidered the
+  same day): bump kyoto-bus date=20261205
+  (43b52d01-622c-48f5-9f6f-dc549a76ca7e); CKAN resource read from its
+  dataset page on 2026-12-05.
