@@ -36,10 +36,10 @@ Total: 41 sources checked, 0 errors, 2 warnings, 19 info (exit 2 attention).
 
 ### CRITICAL
 
-| Source       | Adopted (start_at)                                          | Remote                                                         |
-| ------------ | ----------------------------------------------------------- | -------------------------------------------------------------- |
-| iyotetsu-bus | date=20261025 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31, `in`) |
-| nagoya-srt   | date=20260911 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261203 (2026-12-03, feed 2026-12-02 - 2027-03-31, `in`) |
+| Source       | Adopted (start_at)                                          | Remote                                                                                               |
+| ------------ | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| iyotetsu-bus | date=20261025 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31, `in`) -> adopted date=20261201 (2026-12-05) |
+| nagoya-srt   | date=20260911 (download HTTP 404; LOCAL_NO_DOWNLOAD_REPORT) | date=20261203 (2026-12-03, feed 2026-12-02 - 2027-03-31, `in`) -> adopted date=20261203 (2026-12-05) |
 
 ### UPDATE CANDIDATE
 
@@ -170,3 +170,12 @@ the same update job.
   date=20261205. The 2026-12-05 14:07 check run confirms all 6 as adopted
   (LOCAL on row `in`); data built and uploaded to Blob by the 13:54 update
   job linked above. iyotetsu-bus and nagoya-srt remain PENDING as above.
+- CORRECTION (2026-12-05 14:24): the PENDING entry above for iyotetsu-bus
+  and nagoya-srt was based on a stale fetch of their CKAN dataset pages.
+  Re-read with cache-busting, both pages list the new revision
+  (iyotetsu-bus 20261201, nagoya-srt 20261203), each resource page's
+  download URL date= matching its title. CKAN and the Members Portal API
+  were consistent.
+- DECIDED 2026-12-05 (user approved both): bump iyotetsu-bus date=20261201
+  (f75b9479-0b92-4652-a25a-d91c8925fb7e) and nagoya-srt date=20261203
+  (cd8f72da-cbcd-4a87-a394-decc28ef5c26). This resolves the PENDING entry.

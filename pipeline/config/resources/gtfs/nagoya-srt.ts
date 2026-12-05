@@ -17,8 +17,8 @@ const nagoyaSrt: GtfsSourceDefinition = {
       datasetUrl:
         'https://ckan.odpt.org/dataset/nagoya_housing_city_planning_bureau_nagoya_srt_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/nagoya_housing_city_planning_bureau_nagoya_srt_all_lines/resource/a7588aea-27fd-4962-b39a-912209f19a1b',
-      resourceId: 'a7588aea-27fd-4962-b39a-912209f19a1b',
+        'https://ckan.odpt.org/dataset/nagoya_housing_city_planning_bureau_nagoya_srt_all_lines/resource/cd8f72da-cbcd-4a87-a394-decc28ef5c26',
+      resourceId: 'cd8f72da-cbcd-4a87-a394-decc28ef5c26',
     },
     provider: {
       name: {
@@ -33,7 +33,7 @@ const nagoyaSrt: GtfsSourceDefinition = {
     /** GtfsResource */
     routeTypes: ['bus'],
     downloadUrl:
-      'https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=20260911',
+      'https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=20261203',
   },
   pipeline: {
     outDir: 'nagoya-srt',
