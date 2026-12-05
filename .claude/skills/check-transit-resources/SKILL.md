@@ -242,6 +242,17 @@ Once the user names the sources and dates to adopt (e.g. "keio-bus -> date=20260
    (`https://ckan.odpt.org/dataset/{dataset}` — the CKAN Action API returns HTML, so
    scrape the resource links; each title embeds the date, e.g. "京都バス-20260724").
    The `downloadUrl` date and `resourceId` must refer to the same version.
+   - **Read CKAN pages cache-busted.** A fetch can return a stale copy of a dataset
+     page (on 2026-12-05 one showed only an old revision while the new one was
+     already published). Always add a throwaway query string, e.g.
+     `https://ckan.odpt.org/dataset/{dataset}?_=<timestamp>`.
+   - **Verify on the resource page, not just the list.** Open the chosen
+     `.../dataset/{dataset}/resource/{uuid}?_=<timestamp>` and confirm its title date
+     AND its download URL `date=` both equal the version being adopted.
+   - **A missing revision is a re-read, not a verdict.** If the check run lists a
+     revision (Members Portal) that the CKAN page does not show, fetch the page
+     again cache-busted before concluding CKAN lacks it. If it is still missing,
+     report the mismatch to the user as-is; do not defer the source on a single read.
 2. **Update `CHANGELOG.md`** under `[Unreleased]` / `### Changed`, one line per source
    in the established format: `- Data: {source} の GTFS resource を {date} 版へ更新。`
 3. **Update `TRANSIT-RESOURCES.md`**: in `## Decisions / Pending`, record what was
