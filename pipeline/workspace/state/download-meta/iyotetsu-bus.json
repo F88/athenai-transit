@@ -2,8 +2,8 @@
   "sourceName": "iyotetsu-bus",
   "type": "gtfs",
   "status": "error",
-  "downloadedAt": "2026-12-04T00:32:47.085Z",
+  "downloadedAt": "2026-12-05T00:22:43.646Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=20261025",
-  "durationMs": 3898,
+  "durationMs": 3999,
   "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=20261025&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }
