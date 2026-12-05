@@ -16,8 +16,8 @@ const kantoBus: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/kanto_bus',
       datasetUrl: 'https://ckan.odpt.org/dataset/kanto_bus_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/kanto_bus_all_lines/resource/65bffcbf-7eb3-4291-8fd4-7cb51ea1409c',
-      resourceId: '65bffcbf-7eb3-4291-8fd4-7cb51ea1409c',
+        'https://ckan.odpt.org/dataset/kanto_bus_all_lines/resource/06500a73-a511-4e6a-954f-970253dccf6c',
+      resourceId: '06500a73-a511-4e6a-954f-970253dccf6c',
     },
     provider: {
       name: {
@@ -43,7 +43,7 @@ const kantoBus: GtfsSourceDefinition = {
     },
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=20261014',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=20261201',
   },
   pipeline: {
     outDir: 'kanto-bus',
