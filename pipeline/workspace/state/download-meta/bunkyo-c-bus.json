@@ -2,12 +2,12 @@
   "sourceName": "bunkyo-c-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T04:56:38.831Z",
+  "downloadedAt": "2026-12-05T05:29:48.989Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/AllLines.zip?date=20260401",
   "size": 49303,
   "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1506,
-  "archivePath": "workspace/_archives/gtfs/bunkyo-c-bus/AllLines_20261205-045640.zip",
+  "durationMs": 1007,
+  "archivePath": "workspace/_archives/gtfs/bunkyo-c-bus/AllLines_20261205-052949.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
