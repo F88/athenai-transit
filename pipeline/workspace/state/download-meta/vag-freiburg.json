@@ -2,12 +2,12 @@
   "sourceName": "vag-freiburg",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-05T05:30:01.676Z",
+  "downloadedAt": "2026-12-06T00:25:11.258Z",
   "url": "https://www.vag-freiburg.de/fileadmin/gtfs/VAGFR.zip",
   "size": 7113926,
   "contentType": "application/zip",
-  "durationMs": 2897,
-  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261205-053004.zip",
+  "durationMs": 3106,
+  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261206-002514.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
