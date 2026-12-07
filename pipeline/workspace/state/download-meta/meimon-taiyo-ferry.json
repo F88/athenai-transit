@@ -2,12 +2,12 @@
   "sourceName": "meimon-taiyo-ferry",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-06T00:24:54.197Z",
+  "downloadedAt": "2026-12-07T00:24:26.138Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/MeimonTaiyoFerry/AllLines.zip?date=20261201",
   "size": 4093,
   "contentType": "application/octet-stream",
-  "durationMs": 1083,
-  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20261206-002455.zip",
+  "durationMs": 1323,
+  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20261207-002427.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
