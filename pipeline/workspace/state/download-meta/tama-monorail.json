@@ -2,12 +2,12 @@
   "sourceName": "tama-monorail",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-07T00:24:22.488Z",
+  "downloadedAt": "2026-12-08T00:22:33.115Z",
   "url": "https://api.odpt.org/api/v4/files/TamaMonorail/data/TamaMonorail-Train-GTFS.zip",
-  "size": 56367,
+  "size": 56438,
   "contentType": "application/zip",
-  "durationMs": 1108,
-  "archivePath": "workspace/_archives/gtfs/tama-monorail/TamaMonorail-Train-GTFS_20261207-002423.zip",
+  "durationMs": 1830,
+  "archivePath": "workspace/_archives/gtfs/tama-monorail/TamaMonorail-Train-GTFS_20261208-002234.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 473
+      "size": 837
     },
     {
       "name": "fare_attributes.txt",
@@ -59,7 +59,7 @@
     "publisherUrl": "https://www.tama-monorail.co.jp/",
     "lang": "ja",
     "startDate": "20260314",
-    "endDate": "20270312",
-    "version": "20260921"
+    "endDate": "20271231",
+    "version": "20261208"
   }
 }

@@ -2,12 +2,12 @@
   "sourceName": "toei-train",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-07T00:24:22.459Z",
+  "downloadedAt": "2026-12-08T00:22:33.373Z",
   "url": "https://api-public.odpt.org/api/v4/files/Toei/data/Toei-Train-GTFS.zip",
-  "size": 779776,
+  "size": 779888,
   "contentType": "application/zip",
-  "durationMs": 1651,
-  "archivePath": "workspace/_archives/gtfs/toei-train/Toei-Train-GTFS_20261207-002424.zip",
+  "durationMs": 1583,
+  "archivePath": "workspace/_archives/gtfs/toei-train/Toei-Train-GTFS_20261208-002234.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 226
+      "size": 798
     },
     {
       "name": "fare_attributes.txt",
@@ -59,7 +59,7 @@
     "publisherUrl": "https://www.kotsu.metro.tokyo.jp/",
     "lang": "ja",
     "startDate": "20261121",
-    "endDate": "20270312",
-    "version": "20261120"
+    "endDate": "20271231",
+    "version": "20261208"
   }
 }

@@ -2,12 +2,12 @@
   "sourceName": "tokyometro",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-07T00:24:22.544Z",
+  "downloadedAt": "2026-12-08T00:22:33.270Z",
   "url": "https://api.odpt.org/api/v4/files/TokyoMetro/data/TokyoMetro-Train-GTFS.zip",
-  "size": 1135584,
+  "size": 1135655,
   "contentType": "application/zip",
-  "durationMs": 1756,
-  "archivePath": "workspace/_archives/gtfs/tokyometro/TokyoMetro-Train-GTFS_20261207-002424.zip",
+  "durationMs": 1911,
+  "archivePath": "workspace/_archives/gtfs/tokyometro/TokyoMetro-Train-GTFS_20261208-002235.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 291
+      "size": 655
     },
     {
       "name": "fare_attributes.txt",
@@ -59,7 +59,7 @@
     "publisherUrl": "https://www.tokyometro.jp/",
     "lang": "ja",
     "startDate": "20260919",
-    "endDate": "20270312",
-    "version": "20261008"
+    "endDate": "20271231",
+    "version": "20261208"
   }
 }

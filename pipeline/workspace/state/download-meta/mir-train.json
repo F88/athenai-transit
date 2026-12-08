@@ -2,12 +2,12 @@
   "sourceName": "mir-train",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-07T00:24:22.338Z",
+  "downloadedAt": "2026-12-08T00:22:33.258Z",
   "url": "https://api.odpt.org/api/v4/files/MIR/data/MIR-Train-GTFS.zip",
-  "size": 89983,
+  "size": 90055,
   "contentType": "application/zip",
-  "durationMs": 1295,
-  "archivePath": "workspace/_archives/gtfs/mir-train/MIR-Train-GTFS_20261207-002423.zip",
+  "durationMs": 1166,
+  "archivePath": "workspace/_archives/gtfs/mir-train/MIR-Train-GTFS_20261208-002234.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 473
+      "size": 837
     },
     {
       "name": "fare_attributes.txt",
@@ -59,7 +59,7 @@
     "publisherUrl": "https://www.mir.co.jp/",
     "lang": "ja",
     "startDate": "20260314",
-    "endDate": "20270312",
-    "version": "20260921"
+    "endDate": "20271231",
+    "version": "20261208"
   }
 }
