@@ -1,10 +1,13 @@
 {
   "sourceName": "sanwa-shosen",
-  "checkedAt": "2026-12-07T10:07:17.617Z",
+  "checkedAt": "2026-12-08T10:07:02.129Z",
   "resourceUrls": [
-    "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20260105"
+    "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20260105",
+    "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20270101"
   ],
-  "result": "ok",
-  "warnings": [],
+  "result": "attention",
+  "warnings": [
+    "REMOTE_NEW_BEFORE_PERIOD"
+  ],
   "errors": []
 }
