@@ -2,12 +2,12 @@
   "sourceName": "tokyometro",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-08T00:22:33.270Z",
+  "downloadedAt": "2026-12-09T00:23:06.683Z",
   "url": "https://api.odpt.org/api/v4/files/TokyoMetro/data/TokyoMetro-Train-GTFS.zip",
   "size": 1135655,
   "contentType": "application/zip",
-  "durationMs": 1911,
-  "archivePath": "workspace/_archives/gtfs/tokyometro/TokyoMetro-Train-GTFS_20261208-002235.zip",
+  "durationMs": 2843,
+  "archivePath": "workspace/_archives/gtfs/tokyometro/TokyoMetro-Train-GTFS_20261209-002309.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

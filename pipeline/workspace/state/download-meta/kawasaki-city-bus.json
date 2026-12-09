@@ -2,12 +2,12 @@
   "sourceName": "kawasaki-city-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-08T00:22:43.753Z",
+  "downloadedAt": "2026-12-09T00:23:21.179Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/TransportationBureau_CityOfKawasaki/AllLines.zip?date=20261101",
   "size": 7469557,
   "contentType": "application/octet-stream",
-  "durationMs": 2943,
-  "archivePath": "workspace/_archives/gtfs/kawasaki-city-bus/AllLines_20261208-002246.zip",
+  "durationMs": 4839,
+  "archivePath": "workspace/_archives/gtfs/kawasaki-city-bus/AllLines_20261209-002325.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
