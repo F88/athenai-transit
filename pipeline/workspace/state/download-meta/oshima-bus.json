@@ -2,12 +2,12 @@
   "sourceName": "oshima-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-09T00:23:30.431Z",
+  "downloadedAt": "2026-12-10T00:25:01.800Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/OshimaBus/AllLines.zip?date=20261001",
   "size": 164934,
   "contentType": "application/octet-stream",
-  "durationMs": 1990,
-  "archivePath": "workspace/_archives/gtfs/oshima-bus/AllLines_20261209-002332.zip",
+  "durationMs": 4967,
+  "archivePath": "workspace/_archives/gtfs/oshima-bus/AllLines_20261210-002506.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

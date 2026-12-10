@@ -2,20 +2,20 @@
   "sourceName": "vag-freiburg",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-09T00:23:36.484Z",
+  "downloadedAt": "2026-12-10T00:25:09.984Z",
   "url": "https://www.vag-freiburg.de/fileadmin/gtfs/VAGFR.zip",
-  "size": 7113926,
+  "size": 7113919,
   "contentType": "application/zip",
-  "durationMs": 1728,
-  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261209-002337.zip",
+  "durationMs": 1883,
+  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261210-002511.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
-      "size": 2198659
+      "size": 2198658
     },
     {
       "name": "agency.txt",
-      "size": 476
+      "size": 474
     },
     {
       "name": "calendar.txt",
