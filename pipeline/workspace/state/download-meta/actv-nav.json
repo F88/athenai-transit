@@ -2,12 +2,12 @@
   "sourceName": "actv-nav",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-10T00:24:45.496Z",
+  "downloadedAt": "2026-12-11T00:26:01.746Z",
   "url": "https://actv.avmspa.it/sites/default/files/attachments/opendata/navigazione/actv_nav.zip",
   "size": 1763842,
   "contentType": "application/zip",
-  "durationMs": 1571,
-  "archivePath": "workspace/_archives/gtfs/actv-nav/actv_nav_20261210-002446.zip",
+  "durationMs": 2452,
+  "archivePath": "workspace/_archives/gtfs/actv-nav/actv_nav_20261211-002604.zip",
   "extractedFiles": [
     {
       "name": "routes.txt",

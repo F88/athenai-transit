@@ -2,8 +2,8 @@
   "sourceName": "kyoto-city-bus",
   "type": "gtfs",
   "status": "error",
-  "downloadedAt": "2026-12-10T00:24:57.539Z",
+  "downloadedAt": "2026-12-11T00:26:13.197Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261110",
-  "durationMs": 6363,
+  "durationMs": 3712,
   "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261110&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }
