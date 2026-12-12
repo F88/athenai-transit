@@ -2,12 +2,12 @@
   "sourceName": "uwajima-unyu",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-11T00:26:06.161Z",
+  "downloadedAt": "2026-12-12T00:25:37.111Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20261001",
   "size": 7072,
   "contentType": "application/octet-stream",
-  "durationMs": 987,
-  "archivePath": "workspace/_archives/gtfs/uwajima-unyu/AllLines_20261211-002607.zip",
+  "durationMs": 1321,
+  "archivePath": "workspace/_archives/gtfs/uwajima-unyu/AllLines_20261212-002538.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
