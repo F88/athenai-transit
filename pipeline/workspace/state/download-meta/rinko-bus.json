@@ -2,12 +2,12 @@
   "sourceName": "rinko-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-13T00:29:16.156Z",
+  "downloadedAt": "2026-12-14T00:28:42.652Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KawasakiTsurumiRinkoBus/allrinko.zip?date=20261101",
   "size": 1302199,
   "contentType": "application/octet-stream",
-  "durationMs": 2194,
-  "archivePath": "workspace/_archives/gtfs/rinko-bus/allrinko_20261213-002918.zip",
+  "durationMs": 2416,
+  "archivePath": "workspace/_archives/gtfs/rinko-bus/allrinko_20261214-002844.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

@@ -2,12 +2,12 @@
   "sourceName": "orange-ferry",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-13T00:29:01.163Z",
+  "downloadedAt": "2026-12-14T00:28:27.780Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/OrangeFerry/AllLines.zip?date=20261101",
   "size": 6444,
   "contentType": "application/octet-stream",
-  "durationMs": 1212,
-  "archivePath": "workspace/_archives/gtfs/orange-ferry/AllLines_20261213-002902.zip",
+  "durationMs": 1554,
+  "archivePath": "workspace/_archives/gtfs/orange-ferry/AllLines_20261214-002829.zip",
   "extractedFiles": [
     {
       "name": "translations.txt",
