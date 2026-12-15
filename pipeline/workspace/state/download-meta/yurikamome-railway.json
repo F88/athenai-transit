@@ -2,10 +2,10 @@
   "sourceName": "yurikamome-railway",
   "type": "odpt-json",
   "status": "ok",
-  "downloadedAt": "2026-12-14T00:28:52.961Z",
+  "downloadedAt": "2026-12-15T00:27:39.102Z",
   "url": "https://api.odpt.org/api/v4/odpt:Railway?odpt:operator=odpt.Operator:Yurikamome",
   "size": 3681,
   "contentType": "application/json; charset=utf-8",
-  "durationMs": 905,
-  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_Railway_20261214-002853.json"
+  "durationMs": 847,
+  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_Railway_20261215-002739.json"
 }

@@ -2,12 +2,12 @@
   "sourceName": "twr-rinkai",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-14T00:28:22.038Z",
+  "downloadedAt": "2026-12-15T00:27:02.076Z",
   "url": "https://api.odpt.org/api/v4/files/TWR/data/TWR-Train-GTFS.zip",
-  "size": 33154,
+  "size": 33225,
   "contentType": "application/zip",
-  "durationMs": 1692,
-  "archivePath": "workspace/_archives/gtfs/twr-rinkai/TWR-Train-GTFS_20261214-002823.zip",
+  "durationMs": 2224,
+  "archivePath": "workspace/_archives/gtfs/twr-rinkai/TWR-Train-GTFS_20261215-002704.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 473
+      "size": 837
     },
     {
       "name": "fare_attributes.txt",
@@ -59,7 +59,7 @@
     "publisherUrl": "https://www.twr.co.jp/",
     "lang": "ja",
     "startDate": "20260314",
-    "endDate": "20270312",
-    "version": "20260921"
+    "endDate": "20271231",
+    "version": "20261214"
   }
 }

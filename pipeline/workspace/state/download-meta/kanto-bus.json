@@ -2,12 +2,12 @@
   "sourceName": "kanto-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-14T00:28:33.365Z",
+  "downloadedAt": "2026-12-15T00:27:16.136Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KantoBus/AllLines.zip?date=20261201",
   "size": 2367128,
   "contentType": "application/octet-stream",
-  "durationMs": 3103,
-  "archivePath": "workspace/_archives/gtfs/kanto-bus/AllLines_20261214-002836.zip",
+  "durationMs": 2945,
+  "archivePath": "workspace/_archives/gtfs/kanto-bus/AllLines_20261215-002718.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
