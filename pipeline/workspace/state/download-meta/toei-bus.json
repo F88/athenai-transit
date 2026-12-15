@@ -2,12 +2,12 @@
   "sourceName": "toei-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-15T00:27:30.144Z",
+  "downloadedAt": "2026-12-15T12:54:26.153Z",
   "url": "https://api-public.odpt.org/api/v4/files/Toei/data/ToeiBus-GTFS.zip",
   "size": 8511446,
   "contentType": "application/octet-stream",
-  "durationMs": 4170,
-  "archivePath": "workspace/_archives/gtfs/toei-bus/ToeiBus-GTFS_20261215-002733.zip",
+  "durationMs": 3552,
+  "archivePath": "workspace/_archives/gtfs/toei-bus/ToeiBus-GTFS_20261215-125429.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

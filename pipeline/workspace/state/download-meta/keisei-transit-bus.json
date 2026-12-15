@@ -2,12 +2,12 @@
   "sourceName": "keisei-transit-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-15T00:27:17.261Z",
+  "downloadedAt": "2026-12-15T12:54:15.717Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/KeiseiTransitBus/AllLines.zip?date=20260401",
   "size": 261086,
   "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 2092,
-  "archivePath": "workspace/_archives/gtfs/keisei-transit-bus/AllLines_20261215-002719.zip",
+  "durationMs": 1757,
+  "archivePath": "workspace/_archives/gtfs/keisei-transit-bus/AllLines_20261215-125417.zip",
   "extractedFiles": [
     {
       "name": "translations.txt",
