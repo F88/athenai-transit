@@ -181,3 +181,9 @@ the same update job.
   date=20261201, nagoya-srt date=20261203. The 2026-12-05 14:34 check run
   confirms both as adopted (LOCAL on row #1, `in`); the 14:28 update job
   had no partial failure (all 46 GTFS sources downloaded).
+- DECIDED 2026-12-15 (user approved the PR): bump kyoto-city-bus
+  date=20261201 (09c41cd5-953a-46e4-b5d6-962c65893a56). The adopted
+  date=20261110 was removed upstream; the update job download has returned
+  HTTP 404 every day since 2026-12-07. The CKAN dataset page lists only the
+  20261201 resource (valid 2026-12-01 - 2027-03-31); its resource page
+  download URL date= matches.
