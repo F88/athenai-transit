@@ -2,12 +2,12 @@
   "sourceName": "hankyu-ferry",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-16T00:23:45.311Z",
+  "downloadedAt": "2026-12-17T00:19:40.982Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/HankyuFerry/schedul_hankyu.zip?date=20261120",
   "size": 10780,
   "contentType": "application/octet-stream",
-  "durationMs": 1562,
-  "archivePath": "workspace/_archives/gtfs/hankyu-ferry/schedul_hankyu_20261216-002346.zip",
+  "durationMs": 975,
+  "archivePath": "workspace/_archives/gtfs/hankyu-ferry/schedul_hankyu_20261217-001941.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
