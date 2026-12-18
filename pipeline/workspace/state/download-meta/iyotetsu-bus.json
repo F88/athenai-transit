@@ -2,12 +2,12 @@
   "sourceName": "iyotetsu-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-17T00:19:48.340Z",
+  "downloadedAt": "2026-12-18T00:21:16.591Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/IyotetsuBus/AllLines.zip?date=20261201",
   "size": 877638,
   "contentType": "application/octet-stream",
-  "durationMs": 1708,
-  "archivePath": "workspace/_archives/gtfs/iyotetsu-bus/AllLines_20261217-001949.zip",
+  "durationMs": 2627,
+  "archivePath": "workspace/_archives/gtfs/iyotetsu-bus/AllLines_20261218-002119.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
