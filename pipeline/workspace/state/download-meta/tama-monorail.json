@@ -2,12 +2,12 @@
   "sourceName": "tama-monorail",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-19T00:19:29.592Z",
+  "downloadedAt": "2026-12-20T00:20:53.939Z",
   "url": "https://api.odpt.org/api/v4/files/TamaMonorail/data/TamaMonorail-Train-GTFS.zip",
   "size": 56438,
   "contentType": "application/zip",
-  "durationMs": 1065,
-  "archivePath": "workspace/_archives/gtfs/tama-monorail/TamaMonorail-Train-GTFS_20261219-001930.zip",
+  "durationMs": 1014,
+  "archivePath": "workspace/_archives/gtfs/tama-monorail/TamaMonorail-Train-GTFS_20261220-002054.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
