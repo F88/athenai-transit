@@ -1,10 +1,12 @@
 {
   "sourceName": "okushiri-ferry",
-  "checkedAt": "2026-12-20T10:05:42.387Z",
+  "checkedAt": "2026-12-21T10:06:47.378Z",
   "resourceUrls": [
     "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip?date=20260101"
   ],
-  "result": "ok",
-  "warnings": [],
+  "result": "attention",
+  "warnings": [
+    "ADOPTED_EXPIRING_SOON"
+  ],
   "errors": []
 }

@@ -1,10 +1,14 @@
 {
   "sourceName": "kyoto-city-bus",
-  "checkedAt": "2026-12-20T10:05:42.377Z",
+  "checkedAt": "2026-12-21T10:06:47.369Z",
   "resourceUrls": [
-    "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261201"
+    "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261217"
   ],
-  "result": "ok",
-  "warnings": [],
-  "errors": []
+  "result": "critical",
+  "warnings": [
+    "REMOTE_NEW_IN_PERIOD"
+  ],
+  "errors": [
+    "ADOPTED_MISSING"
+  ]
 }

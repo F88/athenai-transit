@@ -1,12 +1,14 @@
 {
   "sourceName": "kita-bus",
-  "checkedAt": "2026-12-20T10:05:42.380Z",
+  "checkedAt": "2026-12-21T10:06:47.372Z",
   "resourceUrls": [
     "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=20240418",
     "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=20250401",
     "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=20251220"
   ],
-  "result": "ok",
-  "warnings": [],
+  "result": "attention",
+  "warnings": [
+    "ADOPTED_EXPIRING_SOON"
+  ],
   "errors": []
 }

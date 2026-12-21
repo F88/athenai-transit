@@ -1,6 +1,6 @@
 {
   "sourceName": "yokohama-municipal-subway",
-  "checkedAt": "2026-12-20T10:05:42.384Z",
+  "checkedAt": "2026-12-21T10:06:47.375Z",
   "resourceUrls": [
     "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20220101",
     "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20230318",
@@ -9,7 +9,9 @@
     "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20251101",
     "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20251226"
   ],
-  "result": "ok",
-  "warnings": [],
+  "result": "attention",
+  "warnings": [
+    "ADOPTED_EXPIRING_SOON"
+  ],
   "errors": []
 }
