@@ -30,6 +30,9 @@ and this project adheres to [CalVer](https://calver.org/).
 - Data: iyotetsu-bus の GTFS resource を 20261201 版へ更新。
 - Data: nagoya-srt の GTFS resource を 20261203 版へ更新。
 - Data: kyoto-city-bus の GTFS resource を 20261201 版へ更新。
+- Data: nishi-tokyo-bus の GTFS resource を 20261221 版へ更新。
+- Data: kyoto-city-bus の GTFS resource を 20261217 版へ更新。
+- Data: kyoto-bus の GTFS resource を 20261220 版へ更新。
 
 ## [2026.10.02]
 

@@ -187,3 +187,18 @@ the same update job.
   HTTP 404 every day since 2026-12-07. The CKAN dataset page lists only the
   20261201 resource (valid 2026-12-01 - 2027-03-31); its resource page
   download URL date= matches.
+- DECIDED 2026-12-22 (user approved the PR for these three; each CKAN
+  resource read from its resource page cache-busted on 2026-12-22, title
+  date and download URL date= matching):
+    - nishi-tokyo-bus date=20261221 (df682959-536d-4fc1-bbf0-d8012ce8a765),
+      feed 2026-12-21 - 2027-01-04. The adopted date=20261001 download has
+      returned HTTP 404 since 2026-12-19.
+    - kyoto-city-bus date=20261217 (dbbdf452-864c-4a49-b271-1234b5d97127),
+      feed 2026-12-01 - 2027-03-31. The 2026-12-21 check run reported the
+      adopted date=20261201 as ADOPTED_MISSING.
+    - kyoto-bus date=20261220 (c5fb5aa9-285e-413b-bda1-ed0ff1307c60), feed
+      2026-12-20 - 2027-04-04.
+- PENDING (2026-12-22): keio-bus (date=20261223 and date=20261224, both
+  feed to 2027-12-31) and yokohama-municipal-bus (date=20261226, feed
+  2026-12-26 - 2027-12-25) have not started yet; to be adopted in a
+  separate PR on/after 2026-12-26.
