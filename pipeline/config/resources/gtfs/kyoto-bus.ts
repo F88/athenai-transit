@@ -17,8 +17,8 @@ const kyotoBus: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/kyoto_bus',
       datasetUrl: 'https://ckan.odpt.org/dataset/kyoto_bus_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/kyoto_bus_all_lines/resource/43b52d01-622c-48f5-9f6f-dc549a76ca7e',
-      resourceId: '43b52d01-622c-48f5-9f6f-dc549a76ca7e',
+        'https://ckan.odpt.org/dataset/kyoto_bus_all_lines/resource/c5fb5aa9-285e-413b-bda1-ed0ff1307c60',
+      resourceId: 'c5fb5aa9-285e-413b-bda1-ed0ff1307c60',
     },
     provider: {
       name: {
@@ -38,7 +38,7 @@ const kyotoBus: GtfsSourceDefinition = {
     routeTypes: ['bus'],
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261205',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261220',
   },
   pipeline: {
     outDir: 'kyoto-bus',
