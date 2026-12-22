@@ -2,12 +2,12 @@
   "sourceName": "kita-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-21T00:24:15.186Z",
+  "downloadedAt": "2026-12-22T00:21:09.888Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/HitachiAutomobileTransportation/KitaAllLines.zip?date=20251220",
   "size": 33202,
   "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 2011,
-  "archivePath": "workspace/_archives/gtfs/kita-bus/KitaAllLines_20261221-002417.zip",
+  "durationMs": 1377,
+  "archivePath": "workspace/_archives/gtfs/kita-bus/KitaAllLines_20261222-002111.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
