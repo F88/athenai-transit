@@ -2,12 +2,12 @@
   "sourceName": "miyake-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-22T00:21:12.576Z",
+  "downloadedAt": "2026-12-23T00:20:59.588Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/MiyakeVill/AllLine.zip?date=20250929",
   "size": 106023,
   "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1488,
-  "archivePath": "workspace/_archives/gtfs/miyake-bus/AllLine_20261222-002114.zip",
+  "durationMs": 1095,
+  "archivePath": "workspace/_archives/gtfs/miyake-bus/AllLine_20261223-002100.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

@@ -2,16 +2,16 @@
   "sourceName": "actv-nav",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-22T00:20:57.618Z",
+  "downloadedAt": "2026-12-23T00:20:48.868Z",
   "url": "https://actv.avmspa.it/sites/default/files/attachments/opendata/navigazione/actv_nav.zip",
-  "size": 1763842,
+  "size": 2680617,
   "contentType": "application/zip",
-  "durationMs": 1667,
-  "archivePath": "workspace/_archives/gtfs/actv-nav/actv_nav_20261222-002059.zip",
+  "durationMs": 2395,
+  "archivePath": "workspace/_archives/gtfs/actv-nav/actv_nav_20261223-002051.zip",
   "extractedFiles": [
     {
       "name": "routes.txt",
-      "size": 1913
+      "size": 1922
     },
     {
       "name": "calendar.txt",
@@ -19,11 +19,11 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 271
+      "size": 871
     },
     {
       "name": "stop_times.txt",
-      "size": 12412180
+      "size": 19710855
     },
     {
       "name": "agency.txt",
@@ -31,7 +31,7 @@
     },
     {
       "name": "shapes.txt",
-      "size": 1961713
+      "size": 2739265
     },
     {
       "name": "feed_info.txt",
@@ -39,19 +39,19 @@
     },
     {
       "name": "trips.txt",
-      "size": 1151334
+      "size": 1847931
     },
     {
       "name": "stops.txt",
-      "size": 9881
+      "size": 10171
     }
   ],
   "feedInfo": {
     "publisherName": "ACTV S.p.a",
     "publisherUrl": "http://www.actv.it/",
     "lang": "IT",
-    "startDate": "20261120",
-    "endDate": "20261223",
+    "startDate": "20261224",
+    "endDate": "20270122",
     "version": ""
   }
 }
