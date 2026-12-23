@@ -19,19 +19,19 @@ below. If this file conflicts with a newer run, the run wins.
 
 ## Snapshot
 
-- Checked at: 2026-12-05 14:40 +09:00 (run executed 2026-12-05 14:34 +09:00)
-- Source run: <https://github.com/F88/athenai-transit/actions/runs/47484532311>
-- Update job: 2026-12-05 14:28 +09:00 workflow_dispatch run of
-  upload-transit-data-to-vercel-blob.yml after PR #375 was merged,
+- Checked at: 2026-12-23 20:18 +09:00 (run executed 2026-12-23 20:15 +09:00)
+- Source run: <https://github.com/F88/athenai-transit/actions/runs/51318628149>
+- Update job: 2026-12-23 20:07 +09:00 workflow_dispatch run of
+  upload-transit-data-to-vercel-blob.yml after PR #380 was merged,
   concluded success with no partial failure (every `Warn on *` / `Fail on *`
   step skipped)
-  (<https://github.com/F88/athenai-transit/actions/runs/47484005798>)
+  (<https://github.com/F88/athenai-transit/actions/runs/51317100262>)
 
 ## Triage
 
 <!-- Overwritten on every check run. Absolute dates only. -->
 
-Total: 41 sources checked, 0 errors, 0 warnings, 19 info (exit 0).
+Total: 41 sources checked, 0 errors, 17 warnings, 29 info (exit 2 attention).
 
 ### CRITICAL
 
@@ -43,38 +43,38 @@ Total: 41 sources checked, 0 errors, 0 warnings, 19 info (exit 0).
 
 ### UPCOMING
 
-| Source             | Adopted                                                  | Newer                                                                                                              | Adopt on/after                                        |
-| ------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
-| meimon-taiyo-ferry | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31) | date=20270101 (2027-01-01, feed 2027-01-01 - 2027-01-31); date=20270201 (2027-02-01, feed 2027-02-01 - 2027-02-28) | 2027-01-01 (adopted feed ends 2026-12-31); 2027-02-01 |
-| hankyu-ferry       | date=20261120 (2026-11-20, feed 2026-11-20 - 2027-01-31) | date=20270201 (2027-02-01, feed 2027-02-01 - 2027-02-28)                                                           | 2027-02-01 (adopted feed ends 2027-01-31)             |
+| Source                 | Adopted                                                  | Newer                                                                                                                                                                                                                                                      | Adopt on/after                                        |
+| ---------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| keio-bus               | date=20261223 (2026-12-23, feed 2026-12-23 - 2027-12-31) | date=20261224 (2026-12-24); date=20261225 (2026-12-25); date=20261228 (2026-12-28); date=20270105 (2027-01-05); date=20270106 (2027-01-06); date=20270119 (2027-01-19); date=20270122 (2027-01-22); date=20270303 (2027-03-03); every feed ends 2027-12-31 | 2026-12-24 (earliest); 2027-03-03 (latest)            |
+| yokohama-municipal-bus | date=20261101 (2026-11-01, feed 2026-11-01 - 2027-10-31) | date=20261226 (2026-12-26, feed 2026-12-26 - 2027-12-25)                                                                                                                                                                                                   | 2026-12-26                                            |
+| nishi-tokyo-bus        | date=20261221 (2026-12-21, feed 2026-12-21 - 2027-01-04) | date=20261229 (2026-12-29, feed 2026-12-29 - 2027-01-12); date=20270104 (2027-01-04, feed 2027-01-04 - 2027-02-28)                                                                                                                                         | 2026-12-29; 2027-01-04 (adopted feed ends 2027-01-04) |
+| meimon-taiyo-ferry     | date=20261201 (2026-12-01, feed 2026-12-01 - 2026-12-31) | date=20270101 (2027-01-01, feed 2027-01-01 - 2027-01-31); date=20270201 (2027-02-01, feed 2027-02-01 - 2027-02-28)                                                                                                                                         | 2027-01-01 (adopted feed ends 2026-12-31); 2027-02-01 |
+| sanwa-shosen           | date=20260105 (2026-01-05, feed 2026-01-05 - 2026-12-31) | date=20270101 (2027-01-01, feed 2027-01-01 - 2027-04-30)                                                                                                                                                                                                   | 2027-01-01 (adopted feed ends 2026-12-31)             |
+| rinko-bus              | date=20261101 (2026-11-01, feed 2026-11-01 - 2027-11-01) | date=20270101 (2027-01-01, feed 2027-01-01 - 2028-01-01)                                                                                                                                                                                                   | 2027-01-01                                            |
+| hankyu-ferry           | date=20261120 (2026-11-20, feed 2026-11-20 - 2027-01-31) | date=20270201 (2027-02-01, feed 2027-02-01 - 2027-02-28)                                                                                                                                                                                                   | 2027-02-01 (adopted feed ends 2027-01-31)             |
 
 ### No action
 
-Adopted is the newest valid revision for (30): kyoto-bus, rinko-bus,
-yokohama-municipal-subway, yokohama-municipal-bus, kita-bus, bunkyo-c-bus,
-chiyoda-bus, oshima-bus, kanto-bus, itsukishima-kisen, miyake-bus,
-chuo-bus, keio-bus, okushiri-ferry, sanwa-shosen, odakyu-bus,
-uwajima-unyu, iyotetsu-bus, nagoya-srt, shinagawa-c-bus, ota-c-bus,
-meguro-c-bus, kyoto-city-bus, tokai-kisen, nishi-tokyo-bus,
-keisei-transit-bus, orange-ferry, taito-c-bus, suginami-gsm,
-kawasaki-city-bus.
+Adopted is the newest valid revision for (25): keisei-transit-bus,
+kyoto-bus, uwajima-unyu, kyoto-city-bus, kawasaki-city-bus, kanto-bus,
+oshima-bus, chuo-bus, bunkyo-c-bus, kita-bus, chiyoda-bus, tokai-kisen,
+meguro-c-bus, shinagawa-c-bus, ota-c-bus, miyake-bus, suginami-gsm,
+taito-c-bus, iyotetsu-bus, orange-ferry, yokohama-municipal-subway,
+nagoya-srt, odakyu-bus, okushiri-ferry, itsukishima-kisen.
 
 Watch: adopted feed ends 2026-12-31 and no remote resource newer than LOCAL
-exists (as of 2026-12-05) for yokohama-municipal-subway, kita-bus,
-miyake-bus, okushiri-ferry, sanwa-shosen, uwajima-unyu, iyotetsu-bus,
-tokai-kisen, nishi-tokyo-bus. Re-check before 2027-01-01. odakyu-bus
-reports no feed end (`in-no-end`); its feed version string is
-20261001_20261130.
+exists (as of 2026-12-23) for uwajima-unyu, kita-bus, tokai-kisen,
+miyake-bus, iyotetsu-bus, yokohama-municipal-subway, okushiri-ferry.
+Re-check before 2027-01-01. odakyu-bus reports no feed end (`in-no-end`);
+its feed version string is 20261001_20261130.
 
 ### OUT OF SCOPE
 
 9 sources with no remote table in Members Portal API
 (kagoshima-maritime-bureau, mir-train, seibu-bus, tama-monorail, toei-bus,
-toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); all 9 downloaded
-OK in the 2026-12-05 14:28 update job. tokyo-cruise-ship local feed ends
-2026-12-31. The 5 sources not in the checker's target list (actv-nav,
-chii-bus, hachiko-bus, itabashi-rin2-bus, vag-freiburg) downloaded OK in
-the same update job.
+toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); the 2026-12-23
+20:07 update job had no partial failure. tokyo-cruise-ship local feed ends
+2026-12-31 (ADOPTED_EXPIRING_SOON).
 
 ## Decisions / Pending
 
@@ -215,3 +215,14 @@ the same update job.
       2026-12-22 - 2028-11-30.
     - taito-c-bus date=20261223 (592afd2b-64c3-4b2c-83a7-fcb8303d4851),
       feed 2026-12-18 - 2028-06-30.
+- APPLIED (noted 2026-12-23): PR #378 / #379 (kyoto-city-bus
+  date=20261217, nishi-tokyo-bus date=20261221, kyoto-bus date=20261220)
+  and PR #380 (keio-bus, chuo-bus, taito-c-bus date=20261223). The
+  2026-12-23 20:15 check run shows all six as LOCAL (`in`); the 20:07
+  update job after PR #380 had no partial failure.
+- Status as of the 2026-12-23 20:15 check run (noted 2026-12-23): eight
+  keio-bus revisions newer than the adopted date=20261223 are listed, all
+  `before` (date=20261224 through date=20270303, every feed ending
+  2027-12-31); seven of them (date=20261225 and later) first appeared in
+  this run. yokohama-municipal-bus date=20261226 is still `before`
+  (PENDING above).
