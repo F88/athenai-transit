@@ -33,6 +33,9 @@ and this project adheres to [CalVer](https://calver.org/).
 - Data: nishi-tokyo-bus の GTFS resource を 20261221 版へ更新。
 - Data: kyoto-city-bus の GTFS resource を 20261217 版へ更新。
 - Data: kyoto-bus の GTFS resource を 20261220 版へ更新。
+- Data: keio-bus の GTFS resource を 20261223 版へ更新。
+- Data: chuo-bus の GTFS resource を 20261223 版へ更新。
+- Data: taito-c-bus の GTFS resource を 20261223 版へ更新。
 
 ## [2026.10.02]
 
