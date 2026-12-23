@@ -2,12 +2,12 @@
   "sourceName": "tokyo-cruise-ship",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:20:52.194Z",
+  "downloadedAt": "2026-12-23T11:09:47.164Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/TokyoCruiseShip/AllLines.zip?date=20250402",
   "size": 8375,
   "contentType": "application/octet-stream",
-  "durationMs": 920,
-  "archivePath": "workspace/_archives/gtfs/tokyo-cruise-ship/AllLines_20261223-002053.zip",
+  "durationMs": 1428,
+  "archivePath": "workspace/_archives/gtfs/tokyo-cruise-ship/AllLines_20261223-110948.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

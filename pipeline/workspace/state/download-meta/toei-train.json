@@ -2,12 +2,12 @@
   "sourceName": "toei-train",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:20:47.067Z",
+  "downloadedAt": "2026-12-23T11:09:37.430Z",
   "url": "https://api-public.odpt.org/api/v4/files/Toei/data/Toei-Train-GTFS.zip",
   "size": 779888,
   "contentType": "application/zip",
-  "durationMs": 1869,
-  "archivePath": "workspace/_archives/gtfs/toei-train/Toei-Train-GTFS_20261223-002048.zip",
+  "durationMs": 2458,
+  "archivePath": "workspace/_archives/gtfs/toei-train/Toei-Train-GTFS_20261223-110939.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

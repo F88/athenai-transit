@@ -2,16 +2,16 @@
   "sourceName": "chuo-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:20:53.846Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/TokyoChuoCity/Alldata.zip?date=20260712",
-  "size": 36107,
+  "downloadedAt": "2026-12-23T11:09:49.608Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/TokyoChuoCity/Alldata.zip?date=20261223",
+  "size": 46899,
   "contentType": "application/octet-stream",
-  "durationMs": 1057,
-  "archivePath": "workspace/_archives/gtfs/chuo-bus/Alldata_20261223-002054.zip",
+  "durationMs": 1647,
+  "archivePath": "workspace/_archives/gtfs/chuo-bus/Alldata_20261223-110951.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
-      "size": 8240
+      "size": 11065
     },
     {
       "name": "agency.txt",
@@ -23,11 +23,11 @@
     },
     {
       "name": "calendar.txt",
-      "size": 172
+      "size": 210
     },
     {
       "name": "calendar_dates.txt",
-      "size": 1303
+      "size": 1706
     },
     {
       "name": "fare_attributes.txt",
@@ -35,7 +35,7 @@
     },
     {
       "name": "feed_info.txt",
-      "size": 293
+      "size": 294
     },
     {
       "name": "office_jp.txt",
@@ -51,7 +51,7 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 247596
+      "size": 362426
     },
     {
       "name": "stops.txt",
@@ -63,15 +63,15 @@
     },
     {
       "name": "translations.txt",
-      "size": 5377
+      "size": 5387
     }
   ],
   "feedInfo": {
     "publisherName": "株式会社 アチピレーションテクノロジー",
     "publisherUrl": "https://acp-tech.jp/",
     "lang": "ja",
-    "startDate": "20260715",
-    "endDate": "20280630",
-    "version": "edo_20260715_001"
+    "startDate": "20261222",
+    "endDate": "20281130",
+    "version": "edo_20261222_001"
   }
 }

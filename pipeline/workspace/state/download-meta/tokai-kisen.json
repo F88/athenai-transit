@@ -2,12 +2,12 @@
   "sourceName": "tokai-kisen",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:20:51.943Z",
+  "downloadedAt": "2026-12-23T11:09:44.943Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/TokaiKisen/AllLines.zip?date=20261001",
   "size": 16307,
   "contentType": "application/octet-stream",
-  "durationMs": 1047,
-  "archivePath": "workspace/_archives/gtfs/tokai-kisen/AllLines_20261223-002052.zip",
+  "durationMs": 1514,
+  "archivePath": "workspace/_archives/gtfs/tokai-kisen/AllLines_20261223-110946.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

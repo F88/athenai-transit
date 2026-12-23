@@ -2,12 +2,12 @@
   "sourceName": "keio-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:20:55.821Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261201",
-  "size": 5816928,
+  "downloadedAt": "2026-12-23T11:09:52.334Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261223",
+  "size": 5814686,
   "contentType": "application/octet-stream",
-  "durationMs": 2939,
-  "archivePath": "workspace/_archives/gtfs/keio-bus/AllLines_20261223-002058.zip",
+  "durationMs": 4034,
+  "archivePath": "workspace/_archives/gtfs/keio-bus/AllLines_20261223-110955.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 32035286
+      "size": 32026883
     },
     {
       "name": "calendar.txt",
@@ -31,7 +31,7 @@
     },
     {
       "name": "translations.txt",
-      "size": 59052169
+      "size": 59042958
     },
     {
       "name": "feed_info.txt",
@@ -43,7 +43,7 @@
     },
     {
       "name": "trips.txt",
-      "size": 1549319
+      "size": 1545887
     },
     {
       "name": "routes.txt",
@@ -62,8 +62,8 @@
     "publisherName": "株式会社ナビタイムジャパン",
     "publisherUrl": "https://corporate.navitime.co.jp/",
     "lang": "ja",
-    "startDate": "20261201",
+    "startDate": "20261223",
     "endDate": "20271231",
-    "version": "20261201142519"
+    "version": "20261218093805"
   }
 }

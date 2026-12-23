@@ -2,16 +2,16 @@
   "sourceName": "taito-c-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T00:21:04.355Z",
-  "url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoTaitoCity/megurinCCBY40.zip?date=20261102",
-  "size": 79171,
+  "downloadedAt": "2026-12-23T11:10:05.982Z",
+  "url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoTaitoCity/megurinCCBY40.zip?date=20261223",
+  "size": 104895,
   "contentType": "application/octet-stream",
-  "durationMs": 1099,
-  "archivePath": "workspace/_archives/gtfs/taito-c-bus/megurinCCBY40_20261223-002105.zip",
+  "durationMs": 3828,
+  "archivePath": "workspace/_archives/gtfs/taito-c-bus/megurinCCBY40_20261223-111009.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
-      "size": 21482
+      "size": 32627
     },
     {
       "name": "agency.txt",
@@ -23,11 +23,11 @@
     },
     {
       "name": "calendar.txt",
-      "size": 212
+      "size": 353
     },
     {
       "name": "calendar_dates.txt",
-      "size": 1221
+      "size": 2125
     },
     {
       "name": "fare_attributes.txt",
@@ -35,7 +35,7 @@
     },
     {
       "name": "feed_info.txt",
-      "size": 259
+      "size": 295
     },
     {
       "name": "office_jp.txt",
@@ -51,7 +51,7 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 519860
+      "size": 763388
     },
     {
       "name": "stops.txt",
@@ -66,8 +66,8 @@
     "publisherName": "株式会社 アチピレーションテクノロジー",
     "publisherUrl": "https://acp-tech.jp/",
     "lang": "ja",
-    "startDate": "20260301",
-    "endDate": "20271231",
-    "version": "megu_20260301_003"
+    "startDate": "20261218",
+    "endDate": "20280630",
+    "version": "megu_20261218_001"
   }
 }
