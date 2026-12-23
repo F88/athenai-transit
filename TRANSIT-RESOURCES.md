@@ -202,3 +202,16 @@ the same update job.
   feed to 2027-12-31) and yokohama-municipal-bus (date=20261226, feed
   2026-12-26 - 2027-12-25) have not started yet; to be adopted in a
   separate PR on/after 2026-12-26.
+- DECIDED 2026-12-23 (user approved the PR for these three; source check
+  run 51304971164, 2026-12-23 19:04 +09:00; each CKAN resource read from
+  its resource page cache-busted on 2026-12-23, title date and download URL
+  date= matching):
+    - keio-bus date=20261223 (a6cda128-0696-4cc1-8674-5f4934a67872), feed
+      2026-12-23 - 2027-12-31. Chosen over date=20261224 (starts
+      2026-12-24) so that no day is left without data. This resolves the
+      keio-bus part of the PENDING (2026-12-22) entry above;
+      yokohama-municipal-bus stays PENDING.
+    - chuo-bus date=20261223 (324c741f-00f5-40e4-bfb0-7544d50d9b39), feed
+      2026-12-22 - 2028-11-30.
+    - taito-c-bus date=20261223 (592afd2b-64c3-4b2c-83a7-fcb8303d4851),
+      feed 2026-12-18 - 2028-06-30.
