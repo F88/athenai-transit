@@ -2,10 +2,10 @@
   "sourceName": "yurikamome-station",
   "type": "odpt-json",
   "status": "ok",
-  "downloadedAt": "2026-12-23T11:10:12.865Z",
+  "downloadedAt": "2026-12-24T00:21:09.243Z",
   "url": "https://api.odpt.org/api/v4/odpt:Station?odpt:operator=odpt.Operator:Yurikamome",
   "size": 15822,
   "contentType": "application/json; charset=utf-8",
-  "durationMs": 707,
-  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_Station_20261223-111013.json"
+  "durationMs": 503,
+  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_Station_20261224-002109.json"
 }

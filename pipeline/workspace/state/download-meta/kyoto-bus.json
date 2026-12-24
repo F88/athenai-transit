@@ -2,12 +2,12 @@
   "sourceName": "kyoto-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-23T11:09:55.291Z",
+  "downloadedAt": "2026-12-24T00:20:56.766Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261220",
   "size": 1139134,
   "contentType": "application/octet-stream",
-  "durationMs": 2831,
-  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261223-110958.zip",
+  "durationMs": 1971,
+  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261224-002058.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
