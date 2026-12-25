@@ -2,12 +2,12 @@
   "sourceName": "chuo-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-24T00:20:52.926Z",
+  "downloadedAt": "2026-12-25T00:21:16.673Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/TokyoChuoCity/Alldata.zip?date=20261223",
   "size": 46899,
   "contentType": "application/octet-stream",
-  "durationMs": 1079,
-  "archivePath": "workspace/_archives/gtfs/chuo-bus/Alldata_20261224-002053.zip",
+  "durationMs": 1694,
+  "archivePath": "workspace/_archives/gtfs/chuo-bus/Alldata_20261225-002118.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
