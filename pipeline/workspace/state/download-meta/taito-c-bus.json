@@ -2,12 +2,12 @@
   "sourceName": "taito-c-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-25T00:21:31.741Z",
+  "downloadedAt": "2026-12-26T00:21:06.365Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoTaitoCity/megurinCCBY40.zip?date=20261223",
   "size": 104895,
   "contentType": "application/octet-stream",
-  "durationMs": 1746,
-  "archivePath": "workspace/_archives/gtfs/taito-c-bus/megurinCCBY40_20261225-002133.zip",
+  "durationMs": 1087,
+  "archivePath": "workspace/_archives/gtfs/taito-c-bus/megurinCCBY40_20261226-002107.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",

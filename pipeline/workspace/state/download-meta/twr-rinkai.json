@@ -2,12 +2,12 @@
   "sourceName": "twr-rinkai",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-25T00:21:04.810Z",
+  "downloadedAt": "2026-12-26T00:20:48.749Z",
   "url": "https://api.odpt.org/api/v4/files/TWR/data/TWR-Train-GTFS.zip",
   "size": 33225,
   "contentType": "application/zip",
-  "durationMs": 1718,
-  "archivePath": "workspace/_archives/gtfs/twr-rinkai/TWR-Train-GTFS_20261225-002106.zip",
+  "durationMs": 973,
+  "archivePath": "workspace/_archives/gtfs/twr-rinkai/TWR-Train-GTFS_20261226-002049.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

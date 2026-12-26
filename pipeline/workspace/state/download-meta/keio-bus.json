@@ -2,12 +2,12 @@
   "sourceName": "keio-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-25T00:21:19.605Z",
+  "downloadedAt": "2026-12-26T00:20:57.829Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261223",
   "size": 5814686,
   "contentType": "application/octet-stream",
-  "durationMs": 4266,
-  "archivePath": "workspace/_archives/gtfs/keio-bus/AllLines_20261225-002123.zip",
+  "durationMs": 2871,
+  "archivePath": "workspace/_archives/gtfs/keio-bus/AllLines_20261226-002100.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
