@@ -2,12 +2,12 @@
   "sourceName": "vag-freiburg",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-27T00:22:45.135Z",
+  "downloadedAt": "2026-12-28T00:23:32.332Z",
   "url": "https://www.vag-freiburg.de/fileadmin/gtfs/VAGFR.zip",
   "size": 3974825,
   "contentType": "application/zip",
-  "durationMs": 2248,
-  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261227-002247.zip",
+  "durationMs": 1433,
+  "archivePath": "workspace/_archives/gtfs/vag-freiburg/VAGFR_20261228-002333.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
