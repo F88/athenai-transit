@@ -2,12 +2,12 @@
   "sourceName": "toei-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-29T00:24:48.452Z",
+  "downloadedAt": "2026-12-30T00:21:45.736Z",
   "url": "https://api-public.odpt.org/api/v4/files/Toei/data/ToeiBus-GTFS.zip",
-  "size": 8495953,
+  "size": 8182124,
   "contentType": "application/octet-stream",
-  "durationMs": 3004,
-  "archivePath": "workspace/_archives/gtfs/toei-bus/ToeiBus-GTFS_20261229-002451.zip",
+  "durationMs": 3576,
+  "archivePath": "workspace/_archives/gtfs/toei-bus/ToeiBus-GTFS_20261230-002148.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -39,11 +39,11 @@
     },
     {
       "name": "trips.txt",
-      "size": 4367235
+      "size": 4185364
     },
     {
       "name": "stop_times.txt",
-      "size": 85928798
+      "size": 82075586
     },
     {
       "name": "calendar.txt",
@@ -51,7 +51,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 7843
+      "size": 7195
     },
     {
       "name": "feed_info.txt",
@@ -74,8 +74,8 @@
     "publisherName": "東京都交通局",
     "publisherUrl": "https://www.kotsu.metro.tokyo.jp/",
     "lang": "ja",
-    "startDate": "20261229",
-    "endDate": "20291228",
-    "version": "20261229_030922"
+    "startDate": "20261230",
+    "endDate": "20291229",
+    "version": "20261230_030915"
   }
 }
