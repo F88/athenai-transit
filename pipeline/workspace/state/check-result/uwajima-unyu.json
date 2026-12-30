@@ -1,12 +1,14 @@
 {
   "sourceName": "uwajima-unyu",
-  "checkedAt": "2026-12-29T10:06:32.487Z",
+  "checkedAt": "2026-12-30T10:07:01.205Z",
   "resourceUrls": [
-    "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20261001"
+    "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20261001",
+    "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20270101"
   ],
   "result": "attention",
   "warnings": [
-    "ADOPTED_EXPIRING_SOON"
+    "ADOPTED_EXPIRING_SOON",
+    "REMOTE_NEW_BEFORE_PERIOD"
   ],
   "errors": []
 }
