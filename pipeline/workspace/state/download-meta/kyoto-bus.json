@@ -2,36 +2,24 @@
   "sourceName": "kyoto-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:17.392Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261220",
-  "size": 1139134,
+  "downloadedAt": "2026-12-31T04:01:04.321Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KyotoBus/AllLines.zip?date=20261230",
+  "size": 1153548,
   "contentType": "application/octet-stream",
-  "durationMs": 2626,
-  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261231-002119.zip",
+  "durationMs": 2798,
+  "archivePath": "workspace/_archives/gtfs/kyoto-bus/AllLines_20261231-040107.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
       "size": 198
     },
     {
-      "name": "stops.txt",
-      "size": 56878
+      "name": "calendar.txt",
+      "size": 677
     },
     {
-      "name": "routes.txt",
-      "size": 9125
-    },
-    {
-      "name": "trips.txt",
-      "size": 665804
-    },
-    {
-      "name": "pattern_jp.txt",
-      "size": 16891
-    },
-    {
-      "name": "stop_times.txt",
-      "size": 12286452
+      "name": "calendar_dates.txt",
+      "size": 5240
     },
     {
       "name": "fare_attributes.txt",
@@ -39,39 +27,51 @@
     },
     {
       "name": "fare_rules.txt",
-      "size": 792945
-    },
-    {
-      "name": "calendar.txt",
-      "size": 593
-    },
-    {
-      "name": "calendar_dates.txt",
-      "size": 5324
+      "size": 794162
     },
     {
       "name": "feed_info.txt",
       "size": 171
     },
     {
-      "name": "translations.txt",
-      "size": 473371
-    },
-    {
       "name": "office_jp.txt",
       "size": 95
     },
     {
+      "name": "pattern_jp.txt",
+      "size": 17469
+    },
+    {
+      "name": "routes.txt",
+      "size": 9125
+    },
+    {
       "name": "shapes.txt",
       "size": 76
+    },
+    {
+      "name": "stops.txt",
+      "size": 56878
+    },
+    {
+      "name": "stop_times.txt",
+      "size": 14346211
+    },
+    {
+      "name": "translations.txt",
+      "size": 486229
+    },
+    {
+      "name": "trips.txt",
+      "size": 770243
     }
   ],
   "feedInfo": {
     "publisherName": "京都バス",
     "publisherUrl": "https://www.kyotobus.jp/",
     "lang": "ja",
-    "startDate": "20261220",
+    "startDate": "20261230",
     "endDate": "20270404",
-    "version": "20261220_20270404"
+    "version": "20261230_20270404"
   }
 }

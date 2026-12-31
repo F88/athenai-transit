@@ -2,12 +2,12 @@
   "sourceName": "seibu-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:24.041Z",
+  "downloadedAt": "2026-12-31T04:01:11.397Z",
   "url": "https://api.odpt.org/api/v4/files/SeibuBus/data/SeibuBus-GTFS.zip",
   "size": 2630602,
   "contentType": "application/zip",
-  "durationMs": 3077,
-  "archivePath": "workspace/_archives/gtfs/seibu-bus/SeibuBus-GTFS_20261231-002126.zip",
+  "durationMs": 2821,
+  "archivePath": "workspace/_archives/gtfs/seibu-bus/SeibuBus-GTFS_20261231-040114.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

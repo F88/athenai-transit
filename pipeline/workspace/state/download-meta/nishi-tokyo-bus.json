@@ -2,12 +2,12 @@
   "sourceName": "nishi-tokyo-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:20.811Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=20261221",
-  "size": 2258191,
+  "downloadedAt": "2026-12-31T04:01:08.126Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=20261229",
+  "size": 2070892,
   "contentType": "application/octet-stream",
-  "durationMs": 3011,
-  "archivePath": "workspace/_archives/gtfs/nishi-tokyo-bus/NTBus_20261231-002123.zip",
+  "durationMs": 2549,
+  "archivePath": "workspace/_archives/gtfs/nishi-tokyo-bus/NTBus_20261231-040110.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -23,7 +23,7 @@
     },
     {
       "name": "trips.txt",
-      "size": 1088418
+      "size": 794606
     },
     {
       "name": "pattern_jp.txt",
@@ -31,7 +31,7 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 20357731
+      "size": 15025819
     },
     {
       "name": "fare_attributes.txt",
@@ -43,11 +43,11 @@
     },
     {
       "name": "calendar.txt",
-      "size": 929
+      "size": 719
     },
     {
       "name": "calendar_dates.txt",
-      "size": 242
+      "size": 1082
     },
     {
       "name": "feed_info.txt",
@@ -70,8 +70,8 @@
     "publisherName": "西東京バス株式会社",
     "publisherUrl": "http://www.nisitokyobus.co.jp",
     "lang": "ja",
-    "startDate": "20261221",
-    "endDate": "20270104",
-    "version": "20261221_20261228"
+    "startDate": "20261229",
+    "endDate": "20270112",
+    "version": "20261229_20270103"
   }
 }

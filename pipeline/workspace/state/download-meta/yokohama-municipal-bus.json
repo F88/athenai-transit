@@ -2,12 +2,12 @@
   "sourceName": "yokohama-municipal-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:26.719Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=20261101",
-  "size": 4049135,
+  "downloadedAt": "2026-12-31T04:01:13.992Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=20261226",
+  "size": 5636575,
   "contentType": "application/octet-stream",
-  "durationMs": 3158,
-  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-bus/Bus_20261231-002129.zip",
+  "durationMs": 3225,
+  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-bus/Bus_20261231-040116.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -23,7 +23,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 1631
+      "size": 8415
     },
     {
       "name": "fare_attributes.txt",
@@ -43,7 +43,7 @@
     },
     {
       "name": "pattern_jp.txt",
-      "size": 38137
+      "size": 38053
     },
     {
       "name": "routes.txt",
@@ -51,11 +51,11 @@
     },
     {
       "name": "shapes.txt",
-      "size": 3509883
+      "size": 3530431
     },
     {
       "name": "stop_times.txt",
-      "size": 37499832
+      "size": 58763849
     },
     {
       "name": "stops.txt",
@@ -67,15 +67,15 @@
     },
     {
       "name": "trips.txt",
-      "size": 1690600
+      "size": 2619897
     }
   ],
   "feedInfo": {
     "publisherName": "横浜市交通局",
     "publisherUrl": "https://www.city.yokohama.lg.jp/kotsu/",
     "lang": "ja",
-    "startDate": "20261101",
-    "endDate": "20271031",
-    "version": "v3.0_20261101"
+    "startDate": "20261226",
+    "endDate": "20271225",
+    "version": "v3.0_20261226"
   }
 }

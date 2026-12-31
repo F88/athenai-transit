@@ -2,12 +2,12 @@
   "sourceName": "yokohama-municipal-subway",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:05.224Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20251226",
-  "size": 263477,
-  "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1882,
-  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-subway/Train_20261231-002107.zip",
+  "downloadedAt": "2026-12-31T04:00:51.226Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20261225",
+  "size": 263470,
+  "contentType": "application/octet-stream",
+  "durationMs": 1931,
+  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-subway/Train_20261231-040053.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 576
+      "size": 524
     },
     {
       "name": "fare_attributes.txt",
@@ -66,8 +66,8 @@
     "publisherName": "横浜市交通局",
     "publisherUrl": "https://www.city.yokohama.lg.jp/kotsu/",
     "lang": "ja",
-    "startDate": "20251226",
-    "endDate": "20261231",
-    "version": "20251226"
+    "startDate": "20261225",
+    "endDate": "20271231",
+    "version": "20261225"
   }
 }

@@ -2,12 +2,12 @@
   "sourceName": "nagoya-srt",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:19.313Z",
+  "downloadedAt": "2026-12-31T04:01:06.621Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/NagoyaHousingCityPlanningBureau/NagoyaSRT_AllLines.zip?date=20261203",
   "size": 7378,
   "contentType": "application/octet-stream",
-  "durationMs": 1386,
-  "archivePath": "workspace/_archives/gtfs/nagoya-srt/NagoyaSRT_AllLines_20261231-002120.zip",
+  "durationMs": 1311,
+  "archivePath": "workspace/_archives/gtfs/nagoya-srt/NagoyaSRT_AllLines_20261231-040107.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

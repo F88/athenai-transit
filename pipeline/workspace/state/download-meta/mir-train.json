@@ -2,12 +2,12 @@
   "sourceName": "mir-train",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T00:21:02.684Z",
+  "downloadedAt": "2026-12-31T04:00:49.008Z",
   "url": "https://api.odpt.org/api/v4/files/MIR/data/MIR-Train-GTFS.zip",
   "size": 90055,
   "contentType": "application/zip",
-  "durationMs": 1719,
-  "archivePath": "workspace/_archives/gtfs/mir-train/MIR-Train-GTFS_20261231-002104.zip",
+  "durationMs": 1535,
+  "archivePath": "workspace/_archives/gtfs/mir-train/MIR-Train-GTFS_20261231-040050.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
