@@ -17,8 +17,8 @@ const uwajimaUnyu: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/uwajima_unyu',
       datasetUrl: 'https://ckan.odpt.org/dataset/uwajima_unyu_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/uwajima_unyu_all_lines/resource/12f67dee-624b-49f3-b185-09b4c99ec6a4',
-      resourceId: '12f67dee-624b-49f3-b185-09b4c99ec6a4',
+        'https://ckan.odpt.org/dataset/uwajima_unyu_all_lines/resource/bedfb645-457d-4da9-9b6d-1af834118ee5',
+      resourceId: 'bedfb645-457d-4da9-9b6d-1af834118ee5',
     },
     provider: {
       name: {
@@ -39,7 +39,7 @@ const uwajimaUnyu: GtfsSourceDefinition = {
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published — feeds are rotated
     // every 3 months.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20261001',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20270101',
   },
   pipeline: {
     outDir: 'uwajima-unyu',
