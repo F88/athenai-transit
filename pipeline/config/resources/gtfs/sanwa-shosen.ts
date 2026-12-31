@@ -17,8 +17,8 @@ const sanwaShosen: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/sanwa_merchant_vessel',
       datasetUrl: 'https://ckan.odpt.org/dataset/sanwa_merchant_vessel_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/sanwa_merchant_vessel_all_lines/resource/099eb941-9f04-40b2-9a3a-0b4808cc30b1',
-      resourceId: '099eb941-9f04-40b2-9a3a-0b4808cc30b1',
+        'https://ckan.odpt.org/dataset/sanwa_merchant_vessel_all_lines/resource/b93e57eb-ec4a-4bcc-96a6-c0e711fcfde0',
+      resourceId: 'b93e57eb-ec4a-4bcc-96a6-c0e711fcfde0',
     },
     provider: {
       name: {
@@ -39,7 +39,7 @@ const sanwaShosen: GtfsSourceDefinition = {
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
     downloadUrl:
-      'https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20260105',
+      'https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20270101',
   },
   pipeline: {
     outDir: 'sanwa-shosen',

@@ -246,3 +246,22 @@ toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); the 2026-12-23
       2026-12-30 - 2027-04-04. The previously listed date=20270101 was
       withdrawn upstream; date=20261230 carries the 2027-01-01 changes.
       date=20270105 is not included.
+- DECIDED 2026-12-31 (user asked on 2026-12-31 to update now the published
+  resources whose start date is tomorrow, and to adopt by start date; source
+  check run 52944838379, 2026-12-31 19:05 +09:00; each CKAN resource read
+  cache-busted on 2026-12-31, title date and download URL date= matching).
+  Merge after the 2026-12-31 data update and before the 2027-01-01 09:00
+  +09:00 run; no manual update on 2026-12-31 after the merge:
+    - meimon-taiyo-ferry date=20270101 (3a29d652-243a-4101-a755-00868e2d3fa2),
+      feed 2027-01-01 - 2027-01-31. date=20270201 (feed 2027-02-01 -
+      2027-02-28) is next, from 2027-02-01.
+    - sanwa-shosen date=20270101 (b93e57eb-ec4a-4bcc-96a6-c0e711fcfde0),
+      feed 2027-01-01 - 2027-04-30.
+    - tokai-kisen date=20270101 (16095eaa-efe0-4a21-a3e9-bfaa3ef4e6af), feed
+      2027-01-01 - 2027-03-31.
+    - uwajima-unyu date=20270101 (bedfb645-457d-4da9-9b6d-1af834118ee5), feed
+      2027-01-01 - 2027-03-31.
+    - rinko-bus date=20270101 (ac92ee2a-f4f9-4b5f-b997-17ce4969de8f), feed
+      2027-01-01 - 2028-01-01 (New Year temporary timetable per CKAN). The
+      adopted date=20261101 feed was valid to 2027-11-01; adopted by start
+      date per the user's decision.
