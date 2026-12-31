@@ -17,8 +17,8 @@ const nishiTokyoBus: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/nishi_tokyo_bus',
       datasetUrl: 'https://ckan.odpt.org/dataset/nishi_tokyo_bus_nt_bus',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/nishi_tokyo_bus_nt_bus/resource/df682959-536d-4fc1-bbf0-d8012ce8a765',
-      resourceId: 'df682959-536d-4fc1-bbf0-d8012ce8a765',
+        'https://ckan.odpt.org/dataset/nishi_tokyo_bus_nt_bus/resource/e6334847-63ef-4403-badf-69a4c4a001f5',
+      resourceId: 'e6334847-63ef-4403-badf-69a4c4a001f5',
     },
     provider: {
       name: {
@@ -41,7 +41,7 @@ const nishiTokyoBus: GtfsSourceDefinition = {
     },
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=20261221',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/NishiTokyoBus/NTBus.zip?date=20261229',
   },
   pipeline: {
     outDir: 'nishi-tokyo-bus',

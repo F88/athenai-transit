@@ -226,3 +226,23 @@ toei-train, tokyo-cruise-ship, tokyometro, twr-rinkai); the 2026-12-23
   2027-12-31); seven of them (date=20261225 and later) first appeared in
   this run. yokohama-municipal-bus date=20261226 is still `before`
   (PENDING above).
+- DECIDED 2026-12-31 (user chose to open one PR for these five; source
+  check run 2026-12-30 19:07 +09:00; each CKAN resource read cache-busted
+  between 2026-12-28 and 2026-12-31, title date and download URL date=
+  matching):
+    - yokohama-municipal-bus date=20261226
+      (d022bdf1-3ad4-4a5b-967a-933993d812b9), feed 2026-12-26 -
+      2027-12-25. This resolves the PENDING (2026-12-22) entry above.
+    - keio-bus date=20261228 (fba22037-6ab6-4375-881f-58ccd0e76af3), feed
+      2026-12-28 - 2027-12-31.
+    - nishi-tokyo-bus date=20261229 (e6334847-63ef-4403-badf-69a4c4a001f5),
+      feed 2026-12-29 - 2027-01-12 (year-end timetable). The adopted
+      date=20261221 feed ends 2027-01-04; date=20270104 (feed 2027-01-04 -
+      2027-02-28) is not included.
+    - yokohama-municipal-subway date=20261225
+      (2c7362f5-1168-4d1b-8048-4b2f247e97a0), feed 2026-12-25 -
+      2027-12-31. The adopted date=20251226 feed ends 2026-12-31.
+    - kyoto-bus date=20261230 (bac445a1-f5cd-444e-bbb9-c3d430514741), feed
+      2026-12-30 - 2027-04-04. The previously listed date=20270101 was
+      withdrawn upstream; date=20261230 carries the 2027-01-01 changes.
+      date=20270105 is not included.

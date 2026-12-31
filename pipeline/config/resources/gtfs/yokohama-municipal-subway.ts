@@ -17,8 +17,8 @@ const yokohamaMunicipalSubway: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/yokohama_municipal',
       datasetUrl: 'https://ckan.odpt.org/dataset/yokohama_municipal_train',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/yokohama_municipal_train/resource/27ed8a34-c89f-4c5c-98af-5950f04183e2',
-      resourceId: '27ed8a34-c89f-4c5c-98af-5950f04183e2',
+        'https://ckan.odpt.org/dataset/yokohama_municipal_train/resource/2c7362f5-1168-4d1b-8048-4b2f247e97a0',
+      resourceId: '2c7362f5-1168-4d1b-8048-4b2f247e97a0',
     },
     provider: {
       name: {
@@ -41,7 +41,7 @@ const yokohamaMunicipalSubway: GtfsSourceDefinition = {
     routeTypes: ['subway'],
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20251226',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Train.zip?date=20261225',
   },
   pipeline: {
     outDir: 'yokohama-municipal-subway',
