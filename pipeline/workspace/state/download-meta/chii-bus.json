@@ -2,12 +2,12 @@
   "sourceName": "chii-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-30T00:21:30.767Z",
+  "downloadedAt": "2026-12-31T00:21:11.086Z",
   "url": "https://gtfs-jp.buskita.com/fxc/gtfs.zip",
   "size": 246730,
   "contentType": "application/zip",
-  "durationMs": 1532,
-  "archivePath": "workspace/_archives/gtfs/chii-bus/gtfs_20261230-002132.zip",
+  "durationMs": 1710,
+  "archivePath": "workspace/_archives/gtfs/chii-bus/gtfs_20261231-002112.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

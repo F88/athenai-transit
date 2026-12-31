@@ -2,12 +2,12 @@
   "sourceName": "odakyu-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-30T00:21:41.611Z",
+  "downloadedAt": "2026-12-31T00:21:20.841Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/OdakyuBus/AIILines.zip?date=20260924",
   "size": 4238470,
   "contentType": "application/octet-stream",
-  "durationMs": 3246,
-  "archivePath": "workspace/_archives/gtfs/odakyu-bus/AIILines_20261230-002144.zip",
+  "durationMs": 3955,
+  "archivePath": "workspace/_archives/gtfs/odakyu-bus/AIILines_20261231-002124.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

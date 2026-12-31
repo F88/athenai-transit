@@ -2,12 +2,12 @@
   "sourceName": "itsukishima-kisen",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-30T00:21:22.764Z",
+  "downloadedAt": "2026-12-31T00:21:06.017Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/ItsukishimaKisen/AllLines.zip?date=20261001",
   "size": 5653,
   "contentType": "application/octet-stream",
-  "durationMs": 1318,
-  "archivePath": "workspace/_archives/gtfs/itsukishima-kisen/AllLines_20261230-002124.zip",
+  "durationMs": 1696,
+  "archivePath": "workspace/_archives/gtfs/itsukishima-kisen/AllLines_20261231-002107.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
