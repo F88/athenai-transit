@@ -17,8 +17,8 @@ const yokohamaMunicipalBus: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/yokohama_municipal',
       datasetUrl: 'https://ckan.odpt.org/dataset/yokohama_municipal_bus',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/yokohama_municipal_bus/resource/083ebb2d-d593-43bd-8f7a-f07d20f1a534',
-      resourceId: '083ebb2d-d593-43bd-8f7a-f07d20f1a534',
+        'https://ckan.odpt.org/dataset/yokohama_municipal_bus/resource/d022bdf1-3ad4-4a5b-967a-933993d812b9',
+      resourceId: 'd022bdf1-3ad4-4a5b-967a-933993d812b9',
     },
     provider: {
       name: {
@@ -41,7 +41,7 @@ const yokohamaMunicipalBus: GtfsSourceDefinition = {
     routeTypes: ['bus'],
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=20261101',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=20261226',
   },
   pipeline: {
     outDir: 'yokohama-municipal-bus',

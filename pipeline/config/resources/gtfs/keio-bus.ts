@@ -16,8 +16,8 @@ const keioBus: GtfsSourceDefinition = {
       organizationUrl: 'https://ckan.odpt.org/organization/keio_bus',
       datasetUrl: 'https://ckan.odpt.org/dataset/keio_bus_all_lines',
       resourceUrl:
-        'https://ckan.odpt.org/dataset/keio_bus_all_lines/resource/a6cda128-0696-4cc1-8674-5f4934a67872',
-      resourceId: 'a6cda128-0696-4cc1-8674-5f4934a67872',
+        'https://ckan.odpt.org/dataset/keio_bus_all_lines/resource/fba22037-6ab6-4375-881f-58ccd0e76af3',
+      resourceId: 'fba22037-6ab6-4375-881f-58ccd0e76af3',
     },
     provider: {
       name: {
@@ -43,7 +43,7 @@ const keioBus: GtfsSourceDefinition = {
     },
     // The date parameter is required and must match a published version on CKAN.
     // Update this value when a new version is published.
-    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261223',
+    downloadUrl: 'https://api.odpt.org/api/v4/files/odpt/KeioBus/AllLines.zip?date=20261228',
   },
   pipeline: {
     outDir: 'keio-bus',
