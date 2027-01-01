@@ -1,13 +1,14 @@
 {
   "sourceName": "miyake-bus",
-  "checkedAt": "2026-12-31T10:06:33.230Z",
+  "checkedAt": "2027-01-01T10:06:41.155Z",
   "resourceUrls": [
     "https://api-public.odpt.org/api/v4/files/odpt/MiyakeVill/AllLine.zip?date=20241108",
     "https://api-public.odpt.org/api/v4/files/odpt/MiyakeVill/AllLine.zip?date=20250929"
   ],
-  "result": "attention",
-  "warnings": [
-    "ADOPTED_EXPIRING_SOON"
-  ],
-  "errors": []
+  "result": "critical",
+  "warnings": [],
+  "errors": [
+    "ADOPTED_EXPIRED",
+    "REMOTE_NO_VALID_DATA"
+  ]
 }
