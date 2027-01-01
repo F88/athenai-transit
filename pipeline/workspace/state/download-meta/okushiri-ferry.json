@@ -1,85 +1,9 @@
 {
   "sourceName": "okushiri-ferry",
   "type": "gtfs",
-  "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:54.693Z",
+  "status": "error",
+  "downloadedAt": "2027-01-01T00:23:07.938Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip?date=20260101",
-  "size": 8726,
-  "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1258,
-  "archivePath": "workspace/_archives/gtfs/okushiri-ferry/Okushiri_Esashi_Ferry_Route_20261231-040055.zip",
-  "extractedFiles": [
-    {
-      "name": "agency.txt",
-      "size": 225
-    },
-    {
-      "name": "calendar.txt",
-      "size": 764
-    },
-    {
-      "name": "calendar_dates.txt",
-      "size": 31
-    },
-    {
-      "name": "fare_attributes.txt",
-      "size": 494
-    },
-    {
-      "name": "fare_rules.txt",
-      "size": 1090
-    },
-    {
-      "name": "feed_info.txt",
-      "size": 234
-    },
-    {
-      "name": "payload.txt",
-      "size": 166
-    },
-    {
-      "name": "payload_fare_attributes.txt",
-      "size": 5358
-    },
-    {
-      "name": "payload_fare_rules.txt",
-      "size": 4780
-    },
-    {
-      "name": "routes.txt",
-      "size": 242
-    },
-    {
-      "name": "shapes.txt",
-      "size": 3479
-    },
-    {
-      "name": "ships.txt",
-      "size": 174
-    },
-    {
-      "name": "stops.txt",
-      "size": 555
-    },
-    {
-      "name": "stop_times.txt",
-      "size": 9776
-    },
-    {
-      "name": "translations.txt",
-      "size": 20991
-    },
-    {
-      "name": "trips.txt",
-      "size": 9289
-    }
-  ],
-  "feedInfo": {
-    "publisherName": "オクシリアイランドフェリー株式会社",
-    "publisherUrl": "https://heartlandferry.jp/",
-    "lang": "ja",
-    "startDate": "20260101",
-    "endDate": "20261231",
-    "version": "2.0"
-  }
+  "durationMs": 3845,
+  "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip?date=20260101&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }

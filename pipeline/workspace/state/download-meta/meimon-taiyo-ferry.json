@@ -2,12 +2,12 @@
   "sourceName": "meimon-taiyo-ferry",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:54.505Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/MeimonTaiyoFerry/AllLines.zip?date=20261201",
-  "size": 4093,
+  "downloadedAt": "2027-01-01T00:23:07.691Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/MeimonTaiyoFerry/AllLines.zip?date=20270101",
+  "size": 4480,
   "contentType": "application/octet-stream",
-  "durationMs": 1241,
-  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20261231-040055.zip",
+  "durationMs": 1065,
+  "archivePath": "workspace/_archives/gtfs/meimon-taiyo-ferry/AllLines_20270101-002308.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -15,19 +15,19 @@
     },
     {
       "name": "calendar.txt",
-      "size": 496
+      "size": 363
     },
     {
       "name": "calendar_dates.txt",
-      "size": 31
+      "size": 575
     },
     {
       "name": "fare_attributes.txt",
-      "size": 193
+      "size": 254
     },
     {
       "name": "fare_rules.txt",
-      "size": 276
+      "size": 398
     },
     {
       "name": "feed_info.txt",
@@ -51,7 +51,7 @@
     },
     {
       "name": "ships.txt",
-      "size": 228
+      "size": 240
     },
     {
       "name": "stops.txt",
@@ -59,23 +59,23 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 1552
+      "size": 1490
     },
     {
       "name": "translations.txt",
-      "size": 170
+      "size": 1894
     },
     {
       "name": "trips.txt",
-      "size": 1753
+      "size": 1420
     }
   ],
   "feedInfo": {
     "publisherName": "名門大洋フェリー",
     "publisherUrl": "https://www.cityline.co.jp/",
     "lang": "ja",
-    "startDate": "20261201",
-    "endDate": "20261231",
+    "startDate": "20270101",
+    "endDate": "20270131",
     "version": "2.0"
   }
 }

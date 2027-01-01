@@ -2,12 +2,12 @@
   "sourceName": "yokohama-municipal-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:01:13.992Z",
+  "downloadedAt": "2027-01-01T00:23:22.954Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/YokohamaMunicipal/Bus.zip?date=20261226",
   "size": 5636575,
   "contentType": "application/octet-stream",
-  "durationMs": 3225,
-  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-bus/Bus_20261231-040116.zip",
+  "durationMs": 2728,
+  "archivePath": "workspace/_archives/gtfs/yokohama-municipal-bus/Bus_20270101-002325.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

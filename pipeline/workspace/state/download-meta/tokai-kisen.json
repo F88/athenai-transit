@@ -2,12 +2,12 @@
   "sourceName": "tokai-kisen",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:55.089Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/TokaiKisen/AllLines.zip?date=20261001",
-  "size": 16307,
+  "downloadedAt": "2027-01-01T00:23:08.976Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/TokaiKisen/AllLines.zip?date=20270101",
+  "size": 14930,
   "contentType": "application/octet-stream",
-  "durationMs": 1314,
-  "archivePath": "workspace/_archives/gtfs/tokai-kisen/AllLines_20261231-040056.zip",
+  "durationMs": 1031,
+  "archivePath": "workspace/_archives/gtfs/tokai-kisen/AllLines_20270101-002309.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -15,11 +15,11 @@
     },
     {
       "name": "calendar.txt",
-      "size": 2756
+      "size": 2354
     },
     {
       "name": "calendar_dates.txt",
-      "size": 25621
+      "size": 23066
     },
     {
       "name": "fare_attributes.txt",
@@ -51,7 +51,7 @@
     },
     {
       "name": "ships.txt",
-      "size": 412
+      "size": 387
     },
     {
       "name": "stops.txt",
@@ -59,23 +59,23 @@
     },
     {
       "name": "stop_times.txt",
-      "size": 44361
+      "size": 35952
     },
     {
       "name": "translations.txt",
-      "size": 7267
+      "size": 6736
     },
     {
       "name": "trips.txt",
-      "size": 34436
+      "size": 28761
     }
   ],
   "feedInfo": {
     "publisherName": "東海汽船",
     "publisherUrl": "https://www.tokaikisen.co.jp/",
     "lang": "ja",
-    "startDate": "20261001",
-    "endDate": "20261231",
+    "startDate": "20270101",
+    "endDate": "20270331",
     "version": "2.0"
   }
 }

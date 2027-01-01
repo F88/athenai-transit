@@ -2,12 +2,12 @@
   "sourceName": "kagoshima-maritime-bureau",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:52.316Z",
+  "downloadedAt": "2027-01-01T00:23:06.658Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KagoshimaCityMaritimeBureau/AllLines.zip?date=20251010",
   "size": 8016,
   "contentType": "application/octet-stream",
-  "durationMs": 1334,
-  "archivePath": "workspace/_archives/gtfs/kagoshima-maritime-bureau/AllLines_20261231-040053.zip",
+  "durationMs": 1029,
+  "archivePath": "workspace/_archives/gtfs/kagoshima-maritime-bureau/AllLines_20270101-002307.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

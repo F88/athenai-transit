@@ -2,76 +2,76 @@
   "sourceName": "rinko-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:01:09.765Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/KawasakiTsurumiRinkoBus/allrinko.zip?date=20261101",
-  "size": 1302199,
+  "downloadedAt": "2027-01-01T00:23:19.294Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/KawasakiTsurumiRinkoBus/allrinko.zip?date=20270101",
+  "size": 1302505,
   "contentType": "application/octet-stream",
-  "durationMs": 2312,
-  "archivePath": "workspace/_archives/gtfs/rinko-bus/allrinko_20261231-040111.zip",
+  "durationMs": 2124,
+  "archivePath": "workspace/_archives/gtfs/rinko-bus/allrinko_20270101-002321.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
       "size": 201
     },
     {
-      "name": "calendar.txt",
-      "size": 593
+      "name": "stops.txt",
+      "size": 67109
     },
     {
-      "name": "calendar_dates.txt",
-      "size": 1880
-    },
-    {
-      "name": "fare_attributes.txt",
-      "size": 72
-    },
-    {
-      "name": "fare_rules.txt",
-      "size": 55
-    },
-    {
-      "name": "feed_info.txt",
-      "size": 198
-    },
-    {
-      "name": "office_jp.txt",
-      "size": 149
-    },
-    {
-      "name": "pattern_jp.txt",
-      "size": 11452
-    },
-    {
-      "name": "routes.txt",
-      "size": 5180
+      "name": "stop_times.txt",
+      "size": 12630913
     },
     {
       "name": "shapes.txt",
       "size": 76
     },
     {
-      "name": "stop_times.txt",
-      "size": 12631870
+      "name": "routes.txt",
+      "size": 5268
     },
     {
-      "name": "stops.txt",
-      "size": 67109
+      "name": "pattern_jp.txt",
+      "size": 11530
+    },
+    {
+      "name": "office_jp.txt",
+      "size": 149
+    },
+    {
+      "name": "trips.txt",
+      "size": 775083
     },
     {
       "name": "translations.txt",
       "size": 135087
     },
     {
-      "name": "trips.txt",
-      "size": 772948
+      "name": "feed_info.txt",
+      "size": 198
+    },
+    {
+      "name": "fare_rules.txt",
+      "size": 55
+    },
+    {
+      "name": "fare_attributes.txt",
+      "size": 72
+    },
+    {
+      "name": "calendar_dates.txt",
+      "size": 1040
+    },
+    {
+      "name": "calendar.txt",
+      "size": 593
     }
   ],
   "feedInfo": {
     "publisherName": "川崎鶴見臨港バス株式会社",
     "publisherUrl": "https://www.rinkobus.co.jp/",
     "lang": "ja",
-    "startDate": "20261101",
-    "endDate": "20271101",
-    "version": "20261101_20270331"
+    "startDate": "20270101",
+    "endDate": "20280101",
+    "version": "20270101_20270107"
   }
 }

@@ -2,12 +2,12 @@
   "sourceName": "uwajima-unyu",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:57.430Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20261001",
-  "size": 7072,
+  "downloadedAt": "2027-01-01T00:23:10.123Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/UwajimaUnyu/AllLines.zip?date=20270101",
+  "size": 7581,
   "contentType": "application/octet-stream",
-  "durationMs": 1263,
-  "archivePath": "workspace/_archives/gtfs/uwajima-unyu/AllLines_20261231-040058.zip",
+  "durationMs": 1056,
+  "archivePath": "workspace/_archives/gtfs/uwajima-unyu/AllLines_20270101-002311.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 5679
+      "size": 5284
     },
     {
       "name": "fare_attributes.txt",
@@ -31,7 +31,7 @@
     },
     {
       "name": "feed_info.txt",
-      "size": 202
+      "size": 239
     },
     {
       "name": "payload.txt",
@@ -39,11 +39,11 @@
     },
     {
       "name": "payload_fare_attributes.txt",
-      "size": 126
+      "size": 1542
     },
     {
       "name": "payload_fare_rules.txt",
-      "size": 62
+      "size": 2318
     },
     {
       "name": "routes.txt",
@@ -54,28 +54,28 @@
       "size": 139
     },
     {
+      "name": "stop_times.txt",
+      "size": 23987
+    },
+    {
       "name": "stops.txt",
       "size": 740
     },
     {
-      "name": "stop_times.txt",
-      "size": 23082
-    },
-    {
       "name": "translations.txt",
-      "size": 671
+      "size": 832
     },
     {
       "name": "trips.txt",
-      "size": 19198
+      "size": 19786
     }
   ],
   "feedInfo": {
     "publisherName": "宇和島運輸",
     "publisherUrl": "https://www.uwajimaunyu.co.jp/",
     "lang": "ja",
-    "startDate": "20260701",
-    "endDate": "20261231",
-    "version": "2.0"
+    "startDate": "20270101",
+    "endDate": "20270331",
+    "version": "20261230_2"
   }
 }

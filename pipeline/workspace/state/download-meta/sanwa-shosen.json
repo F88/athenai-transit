@@ -2,12 +2,12 @@
   "sourceName": "sanwa-shosen",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2026-12-31T04:00:54.918Z",
-  "url": "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20260105",
-  "size": 5296,
-  "contentType": "text/plain; charset=ASCII-8BIT",
-  "durationMs": 1245,
-  "archivePath": "workspace/_archives/gtfs/sanwa-shosen/AllLines_20261231-040056.zip",
+  "downloadedAt": "2027-01-01T00:23:08.517Z",
+  "url": "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20270101",
+  "size": 5245,
+  "contentType": "application/octet-stream",
+  "durationMs": 1148,
+  "archivePath": "workspace/_archives/gtfs/sanwa-shosen/AllLines_20270101-002309.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",
@@ -19,7 +19,7 @@
     },
     {
       "name": "calendar_dates.txt",
-      "size": 211
+      "size": 31
     },
     {
       "name": "fare_attributes.txt",
@@ -78,8 +78,8 @@
     "publisherName": "三和商船株式会社",
     "publisherUrl": "https://ezax.co.jp/",
     "lang": "ja",
-    "startDate": "20260105",
-    "endDate": "20261231",
+    "startDate": "20270101",
+    "endDate": "20270430",
     "version": "2.0"
   }
 }
