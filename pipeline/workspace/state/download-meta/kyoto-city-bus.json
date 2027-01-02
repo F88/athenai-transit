@@ -2,12 +2,12 @@
   "sourceName": "kyoto-city-bus",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2027-01-01T00:23:15.754Z",
+  "downloadedAt": "2027-01-02T00:19:54.210Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/KyotoMunicipalTransportation/Kyoto_City_Bus_GTFS.zip?date=20261217",
   "size": 5543644,
   "contentType": "application/octet-stream",
-  "durationMs": 2632,
-  "archivePath": "workspace/_archives/gtfs/kyoto-city-bus/Kyoto_City_Bus_GTFS_20270101-002318.zip",
+  "durationMs": 2506,
+  "archivePath": "workspace/_archives/gtfs/kyoto-city-bus/Kyoto_City_Bus_GTFS_20270102-001956.zip",
   "extractedFiles": [
     {
       "name": "routes.txt",

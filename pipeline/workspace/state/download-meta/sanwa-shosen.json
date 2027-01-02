@@ -2,12 +2,12 @@
   "sourceName": "sanwa-shosen",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2027-01-01T00:23:08.517Z",
+  "downloadedAt": "2027-01-02T00:19:46.716Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/SanwaMerchantVessel/AllLines.zip?date=20270101",
   "size": 5245,
   "contentType": "application/octet-stream",
-  "durationMs": 1148,
-  "archivePath": "workspace/_archives/gtfs/sanwa-shosen/AllLines_20270101-002309.zip",
+  "durationMs": 907,
+  "archivePath": "workspace/_archives/gtfs/sanwa-shosen/AllLines_20270102-001947.zip",
   "extractedFiles": [
     {
       "name": "agency.txt",

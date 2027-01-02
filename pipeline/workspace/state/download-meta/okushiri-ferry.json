@@ -2,8 +2,8 @@
   "sourceName": "okushiri-ferry",
   "type": "gtfs",
   "status": "error",
-  "downloadedAt": "2027-01-01T00:23:07.938Z",
+  "downloadedAt": "2027-01-02T00:19:45.818Z",
   "url": "https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip?date=20260101",
-  "durationMs": 3845,
+  "durationMs": 3681,
   "error": "Failed after 3 attempts (https://api.odpt.org/api/v4/files/odpt/OkushiriIslandFerry/Okushiri_Esashi_Ferry_Route.zip?date=20260101&acl:consumerKey=[REDACTED] Error: HTTP 404 Not Found"
 }

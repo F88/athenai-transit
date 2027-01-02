@@ -2,10 +2,10 @@
   "sourceName": "yurikamome-station-timetable",
   "type": "odpt-json",
   "status": "ok",
-  "downloadedAt": "2027-01-01T00:23:28.864Z",
+  "downloadedAt": "2027-01-02T00:20:07.700Z",
   "url": "https://api.odpt.org/api/v4/odpt:StationTimetable?odpt:operator=odpt.Operator:Yurikamome",
   "size": 2247973,
   "contentType": "application/json; charset=utf-8",
-  "durationMs": 895,
-  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_StationTimetable_20270101-002329.json"
+  "durationMs": 953,
+  "archivePath": "workspace/_archives/odpt-json/yurikamome/odpt_StationTimetable_20270102-002008.json"
 }

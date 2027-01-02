@@ -2,12 +2,12 @@
   "sourceName": "suginami-gsm",
   "type": "gtfs",
   "status": "ok",
-  "downloadedAt": "2027-01-01T00:23:21.279Z",
+  "downloadedAt": "2027-01-02T00:19:59.476Z",
   "url": "https://api-public.odpt.org/api/v4/files/odpt/TokyoSuginamiCity/GreenSlowMobility.zip?date=20261001",
   "size": 5030,
   "contentType": "application/octet-stream",
-  "durationMs": 1039,
-  "archivePath": "workspace/_archives/gtfs/suginami-gsm/GreenSlowMobility_20270101-002322.zip",
+  "durationMs": 907,
+  "archivePath": "workspace/_archives/gtfs/suginami-gsm/GreenSlowMobility_20270102-002000.zip",
   "extractedFiles": [
     {
       "name": "trips.txt",
